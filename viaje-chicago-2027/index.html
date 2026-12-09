@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicago para dos</title>
+<meta name="claude:search" content="Plan de viaje de seis días a Chicago para dos personas saliendo de El Paso en septiembre de 2027: fechas recomendadas, vuelos directos, hoteles de gama media, itinerario día a día, presupuesto estimado y lista de reservas. Diseño inspirado en la bandera de Chicago, con franjas azul celeste, estrellas rojas de seis puntas y un skyline ilustrado. Es una guía o itinerario de viaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800&display=swap">
+<style>
+/* VOICE everyday travel plan: clear, warm, practical
+   IDEA the Chicago city flag: sky-blue stripes as the route, red six-pointed stars as the six days
+   PICTURE illustrated skyline (Willis, Hancock, Trump, Aon, Marina City) standing on a blue stripe of day-stars
+   COLOUR white ground (lake at night in dark), flag blue #41b6e6, flag red, deep lake ink
+   TYPE Big Shoulders Display (made for Chicago) + Inter
+   LAYOUT title and key figures across the top, skyline full width, star route under it; one column of sections below, phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1620);--ink:light-dark(#0f1f2a,#e9f2f7);--mut:light-dark(#4b5d69,#a3b6c3);--blue:#41b6e6;--bsoft:light-dark(#e6f5fc,#11283a);--red:light-dark(#d4001c,#ff5a69);--line:light-dark(#d3e3eb,#22394b);--b1:light-dark(#d7eef8,#132a3b);--b2:light-dark(#86c8e6,#21486a);--b3:light-dark(#21506d,#2f6688);--sh:light-dark(rgba(15,40,60,.16),rgba(0,0,0,.28));--win:light-dark(rgba(255,255,255,.6),#ffd27a);--x:light-dark(#4f9cc2,#5f8fb0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display","Big Shoulders",Oswald,"Arial Narrow",sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(44px,7vw,72px)}
+h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:6px}
+h3{font-size:24px}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--blue);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--red)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;margin-bottom:24px}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 40px;align-items:end;padding-bottom:20px}
+.top p{font-size:17px;max-width:56ch;margin:14px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.kpi{padding:12px 12px 10px 0;border-bottom:1px solid var(--line)}
+.kpi b{display:block;font:800 clamp(30px,4vw,40px)/1 "Big Shoulders Display","Big Shoulders",Oswald,sans-serif;white-space:nowrap}
+.kpi span{font-size:14px;color:var(--mut)}
+.kpi:first-child b{color:var(--red)}
+.sky{position:relative;height:clamp(170px,23vw,440px)}
+.sky svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.route{background:var(--blue);color:#0b1620;padding:16px max(5vw,16px) 18px}
+.route ol{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;position:relative}
+.route ol::before{content:"";position:absolute;left:4%;right:4%;top:17px;height:3px;background:#fff;opacity:.85}
+.route a{display:block;text-decoration:none;text-align:center;position:relative;border-radius:10px;padding:0 2px 4px;min-height:44px}
+.route a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.st{width:36px;height:36px;display:block;margin:0 auto 4px;fill:#e4002b;transition:transform .25s}
+.route a:hover .st,.route a:focus-visible .st{transform:scale(1.25) rotate(30deg)}
+.route b{display:block;font-size:14px}
+.route small{display:block;font-size:13px;line-height:1.3}
+.nav{border-bottom:1px solid var(--line);background:var(--bg);z-index:5}
+.nav .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;padding:10px 12px;font-size:15px;font-weight:600;text-decoration:none;border-radius:8px}
+.nav a:hover{background:var(--bsoft)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card.pick{background:var(--bsoft);border-color:var(--blue)}
+.card h3{margin-bottom:4px}
+.card .d{font-weight:700;font-size:17px;margin-bottom:8px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--red);color:#fff;margin-bottom:8px}
+.tag.g{background:var(--blue);color:#0b1620}
+ul.tight{margin:0;padding-left:18px}
+ul.tight li{margin-bottom:5px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0}
+.nw{white-space:nowrap}
+.note{font-size:14px;color:var(--mut);margin-top:10px}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.day:first-of-type{border-top:2px solid var(--ink)}
+.dn{font:800 64px/.9 "Big Shoulders Display","Big Shoulders",Oswald,sans-serif;color:var(--blue)}
+.dd{font-weight:700;margin-top:6px}
+.day h3{margin-bottom:10px}
+.it{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:4px 16px;margin:0}
+.it dt{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.it dd{margin:0}
+.it .c{font-size:14px;color:var(--mut);text-align:right;white-space:nowrap}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content max-content;gap:10px 14px;align-items:center}
+.bars .l{font-weight:600}
+.bars .t{height:22px;background:var(--bsoft);border-radius:4px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--blue)}
+.bars .t i.h{background:var(--red)}
+.bars .v{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bars .p{text-align:right;color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
+.tot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:2px solid var(--ink);margin-top:14px;padding-top:10px;font-weight:700;font-size:18px}
+.tot span{white-space:nowrap}
+.food{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+.food div{border-top:3px solid var(--red);padding-top:10px}
+.food b{display:block;font-size:17px}
+.chk{list-style:none;padding:0;margin:0}
+.chk li{padding:12px 0;border-bottom:1px solid var(--line)}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--red)}
+.chk label{display:grid;grid-template-columns:28px max-content minmax(0,1fr);gap:4px 12px;align-items:start;cursor:pointer}
+.chk .w{font-weight:700;white-space:nowrap}
+.chk li.done span:last-child{text-decoration:line-through;color:var(--mut)}
+.src{columns:2 22em;column-gap:32px;font-size:14px;padding-left:18px}
+.src li{margin-bottom:6px;break-inside:avoid}
+footer{background:var(--blue);color:#0b1620;font-size:14px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}.day{grid-template-columns:minmax(0,1fr);gap:6px}.dn{font-size:48px;display:inline}.dd{display:inline;margin-left:10px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left;flex:none;max-width:45%}.stack td:first-child{font-weight:700;font-size:15px;justify-content:flex-start;text-align:left}.stack td:first-child::before{content:none}
+.route ol{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.route ol::before{display:none}
+.it{grid-template-columns:max-content minmax(0,1fr)}.it .c{grid-column:2;text-align:left;margin-top:-4px;margin-bottom:6px}
+.chk label{grid-template-columns:28px minmax(0,1fr)}.chk label span:last-child{grid-column:2}
+.bars{grid-template-columns:minmax(0,1fr) max-content}.bars .t{grid-column:1/-1;order:3}.bars .p{display:none}}
+@media(prefers-reduced-motion:reduce){.st{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="star" viewBox="-10 -10 20 20"><path d="M0,-10L2.25,-3.9L8.66,-5L4.5,0L8.66,5L2.25,3.9L0,10L-2.25,3.9L-8.66,5L-4.5,0L-8.66,-5L-2.25,-3.9Z"/></symbol>
+</svg>
+
+<header class="band" style="padding-bottom:0">
+<div class="wrap top">
+<div>
+<h1>Chicago para dos, otoño 2027</h1>
+<p>Recomendación: <b>del miércoles 15 al lunes 20 de septiembre de 2027</b>, vuelo directo de El Paso a Midway, hotel céntrico con desayuno y CityPASS para lo imprescindible. Gama media: ni mochilero ni lujo.</p>
+</div>
+<div class="kpis">
+<div class="kpi"><b>≈ $3,300</b><span>total estimado para 2 (USD)</span></div>
+<div class="kpi"><b>≈ $1,650</b><span>por persona, todo incluido</span></div>
+<div class="kpi"><b>5 noches</b><span>6 días en la ciudad</span></div>
+<div class="kpi"><b>≈ 3 h</b><span>vuelo directo ELP → MDW</span></div>
+</div>
+</div>
+</header>
+
+<div class="sky" aria-hidden="true">
+<svg viewBox="0 -30 1200 290" preserveAspectRatio="xMidYMax slice">
+<defs>
+<pattern id="win" width="9" height="11" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="4" height="5" fill="var(--win)"/></pattern>
+<pattern id="corn" width="10" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="10" height="3" fill="var(--win)"/></pattern>
+</defs>
+<g id="back" fill="var(--b1)"></g>
+<g fill="var(--b2)">
+<rect x="250" y="112" width="46" height="148"/><ellipse cx="273" cy="112" rx="17" ry="9"/>
+<rect x="330" y="70" width="80" height="190"/><rect x="340" y="44" width="58" height="30"/><rect x="350" y="26" width="36" height="22"/><rect x="356" y="0" width="3" height="28"/><rect x="377" y="6" width="3" height="22"/>
+<rect x="522" y="160" width="24" height="100" rx="12"/><rect x="552" y="160" width="24" height="100" rx="12"/>
+<rect x="600" y="90" width="52" height="170"/><rect x="607" y="64" width="38" height="30"/><rect x="614" y="46" width="24" height="22"/><rect x="625" y="6" width="2.5" height="42"/>
+<rect x="700" y="58" width="46" height="202"/>
+<polygon points="820,260 892,260 882,40 830,40"/><rect x="829" y="34" width="54" height="7"/><rect x="842" y="0" width="3" height="36"/><rect x="866" y="6" width="3" height="30"/>
+</g>
+<g fill="var(--sh)">
+<rect x="282" y="112" width="14" height="148"/><rect x="386" y="70" width="24" height="190"/><rect x="380" y="44" width="18" height="30"/><rect x="637" y="90" width="15" height="170"/><rect x="733" y="58" width="13" height="202"/><polygon points="868,40 882,40 892,260 874,260"/>
+</g>
+<g>
+<rect x="334" y="78" width="48" height="182" fill="url(#win)"/><rect x="604" y="98" width="32" height="162" fill="url(#win)"/><rect x="703" y="64" width="28" height="196" fill="url(#win)"/><rect x="254" y="120" width="26" height="140" fill="url(#win)"/>
+<rect x="525" y="170" width="18" height="90" fill="url(#corn)"/><rect x="555" y="170" width="18" height="90" fill="url(#corn)"/>
+</g>
+<g stroke="var(--x)" stroke-width="2.2" fill="none">
+<path d="M830 40L884.5 95M882 40L827.5 95M827.5 95L887 150M884.5 95L825 150M825 150L889.5 205M887 150L822.5 205M822.5 205L892 260M889.5 205L820 260"/>
+</g>
+<g id="front" fill="var(--b3)"></g>
+</svg>
+</div>
+
+<nav class="route" aria-label="Días del viaje">
+<ol>
+<li><a href="#dia-1"><svg class="st"><use href="#star"/></svg><b>Día 1, mié 15</b><small>Llegada y el río</small></a></li>
+<li><a href="#dia-2"><svg class="st"><use href="#star"/></svg><b>Día 2, jue 16</b><small>Arte y arquitectura</small></a></li>
+<li><a href="#dia-3"><svg class="st"><use href="#star"/></svg><b>Día 3, vie 17</b><small>Museos y Skydeck</small></a></li>
+<li><a href="#dia-4"><svg class="st"><use href="#star"/></svg><b>Día 4, sáb 18</b><small>Lincoln Park y Cubs</small></a></li>
+<li><a href="#dia-5"><svg class="st"><use href="#star"/></svg><b>Día 5, dom 19</b><small>Pilsen y Mag Mile</small></a></li>
+<li><a href="#dia-6"><svg class="st"><use href="#star"/></svg><b>Día 6, lun 20</b><small>Regreso</small></a></li>
+</ol>
+</nav>
+
+<nav class="nav" aria-label="Secciones"><div class="scroll">
+<a href="#fechas">Fechas</a><a href="#vuelos">Vuelos</a><a href="#hotel">Hotel</a><a href="#itinerario">Itinerario</a><a href="#presupuesto">Presupuesto</a><a href="#comida">Qué comer</a><a href="#logistica">Logística</a><a href="#reservas">Reservas</a><a href="#fuentes">Fuentes</a>
+</div></nav>
+
+<main>
+<section class="band" id="fechas"><div class="wrap">
+<h2>Septiembre gana: buen clima y precios de fin de temporada</h2>
+<p class="lead">Elegí mitad de septiembre porque todavía hace calor agradable, los Cubs juegan en casa y no coincide con el Maratón, que dispara los hoteles en octubre.</p>
+<div class="grid3">
+<div class="card pick"><span class="tag">Recomendada</span><h3>15 al 20 de septiembre</h3><div class="d">Miércoles a lunes</div>
+<ul class="tight"><li>Máximas de 22 a 26 °C, mínimas de 13 a 16 °C.</li><li>Los Cubs juegan en Wrigley Field del 9 al 19 de septiembre.</li><li>Salir en miércoles y volver en lunes suele abaratar el vuelo.</li></ul></div>
+<div class="card"><span class="tag g">Alternativa</span><h3>13 al 18 de octubre</h3><div class="d">Miércoles a lunes</div>
+<ul class="tight"><li>Árboles de otoño y Open House Chicago: más de 200 edificios abiertos gratis (en 2026 fue el 17 y 18 de oct; para 2027 se espera el 16 y 17, por confirmar).</li><li>Más fresco: 9 a 17 °C.</li></ul></div>
+<div class="card"><span class="tag" style="background:var(--ink);color:var(--bg)">Eviten</span><h3>7 al 11 de octubre</h3><div class="d">Maratón de Chicago: domingo 10 de octubre de 2027</div>
+<ul class="tight"><li>Llegan unos 50 mil corredores: hoteles mucho más caros y calles cerradas.</li><li>Si les interesa el Desfile de la Independencia mexicana en La Villita (en 2026 fue el domingo 13 de sep), muevan el viaje al 10–15 de sep.</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="vuelos" style="background:var(--bsoft)"><div class="wrap grid2">
+<div>
+<h2>Vuelo directo a Midway con Southwest</h2>
+<p>Southwest tiene un vuelo directo diario de El Paso a Midway (MDW), de unas 3 horas, y suele ser lo más barato. Midway está a 25 minutos del centro en la línea naranja del metro. United vuela directo a O'Hare (ORD) todos los días como respaldo.</p>
+<p>En sitios como Kayak, Expedia y Momondo se han visto viajes redondos entre <b class="nw">$188</b> y <b class="nw">$341</b> por persona; presupuesto <b class="nw">$300</b> por persona para septiembre.</p>
+<p class="note">Maleta documentada en Southwest: $45 la primera (desde abril de 2026). Viajen con maleta de mano o compartan una documentada.</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Opción</th><th>Llega a</th><th class="n">Duración</th><th class="n">Redondo por persona</th></tr></thead>
+<tbody>
+<tr><td>Southwest directo, 1 al día</td><td>Midway (MDW)</td><td class="n">≈ 3 h</td><td class="n">$200–$350</td></tr>
+<tr><td>United directo, diario</td><td>O'Hare (ORD)</td><td class="n">≈ 3–3.5 h</td><td class="n">$220–$350</td></tr>
+</tbody>
+</table>
+<p class="note">Desde O'Hare: línea azul del metro al centro (≈ 45 min, tarifa especial de unos $5–6).</p>
+</div>
+</div></section>
+
+<section class="band" id="hotel"><div class="wrap">
+<h2>Hotel en el Loop, con desayuno incluido</h2>
+<p class="lead">Dormir en el centro ahorra transporte: casi todo el itinerario queda a pie o a una estación. Mi favorito es el Hampton Inn del edificio Art Déco porque el desayuno caliente gratis ahorra unos $30 al día para dos.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Hotel</th><th>Zona</th><th>Lo bueno</th><th>Ojo</th><th class="n">Noche aprox.</th></tr></thead>
+<tbody>
+<tr><td>Hampton Inn Chicago Downtown/N Loop/Michigan Ave (favorito)</td><td>Loop norte, junto al río</td><td>Edificio histórico del Chicago Motor Club, desayuno caliente gratis</td><td>Cuartos pequeños</td><td class="n">$170–$250</td></tr>
+<tr><td>citizenM Chicago Downtown</td><td>Magnificent Mile</td><td>Moderno, cama king, bien ubicado para compras</td><td>Cuartos compactos; octubre es su mes más caro</td><td class="n">$160–$260</td></tr>
+<tr><td>Hampton Inn Majestic Chicago Theatre District</td><td>Loop, zona de teatros</td><td>A pasos de Millennium Park y del metro</td><td>Sin cocineta</td><td class="n">$160–$240</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Rangos estimados para septiembre de 2027 a partir de tarifas vistas en Kayak y Priceline en 2026 (≈ $100–$150 en temporada baja) y del promedio de Chicago en octubre de 2026 (≈ $235). Súmenle el impuesto hotelero del centro, ≈ 19%. Reserven con cancelación gratis y revisen el precio cada mes.</p>
+</div></section>
+
+<section class="band" id="itinerario" style="padding-top:0"><div class="wrap">
+<h2>Itinerario día por día</h2>
+<p class="lead">Con un ritmo tranquilo: una zona por día, comidas típicas en el camino y las noches libres para jazz, comedia o béisbol.</p>
+
+<article class="day" id="dia-1"><div><div class="dn">1</div><div class="dd">mié 15 sep</div></div><div>
+<h3>Llegada y paseo por el río</h3>
+<dl class="it">
+<dt>Tarde</dt><dd>Vuelo directo El Paso → Midway. Línea naranja al Loop (20–25 min) y check-in.</dd><dd class="c">≈ $3 c/u</dd>
+<dt>Atardecer</dt><dd>Chicago Riverwalk y el puente de Michigan Avenue, con el Wrigley Building y la Tribune Tower enfrente.</dd><dd class="c">Gratis</dd>
+<dt>Cena</dt><dd>Primera pizza deep dish en Lou Malnati's (River North).</dd><dd class="c">≈ $45 los dos</dd>
+</dl></div></article>
+
+<article class="day" id="dia-2"><div><div class="dn">2</div><div class="dd">jue 16 sep</div></div><div>
+<h3>Arte y arquitectura</h3>
+<dl class="it">
+<dt>9:00</dt><dd>Millennium Park: Cloud Gate ("The Bean"), Crown Fountain y Lurie Garden.</dd><dd class="c">Gratis</dd>
+<dt>10:00</dt><dd>Chicago Cultural Center, con la cúpula de vidrio Tiffany más grande del mundo.</dd><dd class="c">Gratis</dd>
+<dt>11:00</dt><dd>Art Institute of Chicago: Nighthawks, American Gothic y los impresionistas. Unas 3 horas.</dd><dd class="c">CityPASS</dd>
+<dt>14:30</dt><dd>Comida en Revival Food Hall (Loop).</dd><dd class="c">≈ $35</dd>
+<dt>16:00</dt><dd>Crucero de arquitectura por el río: el de Shoreline entra en el CityPASS; el del Chicago Architecture Center es el mejor narrado.</dd><dd class="c">CityPASS o $57 c/u</dd>
+<dt>Noche</dt><dd>Jazz en vivo en Andy's Jazz Club (River North).</dd><dd class="c">≈ $20–30 c/u</dd>
+</dl></div></article>
+
+<article class="day" id="dia-3"><div><div class="dn">3</div><div class="dd">vie 17 sep</div></div><div>
+<h3>Museum Campus y el Skydeck al atardecer</h3>
+<dl class="it">
+<dt>9:00</dt><dd>Shedd Aquarium (reserven hora con el CityPASS; lleguen temprano).</dd><dd class="c">CityPASS</dd>
+<dt>12:30</dt><dd>Field Museum: SUE, el T. rex más completo que existe.</dd><dd class="c">CityPASS</dd>
+<dt>16:00</dt><dd>Caminata al Adler Planetarium y Northerly Island: la mejor foto del skyline.</dd><dd class="c">Gratis</dd>
+<dt>18:30</dt><dd>Skydeck en la Willis Tower: el balcón de cristal The Ledge, a 412 m, con la puesta de sol.</dd><dd class="c">CityPASS</dd>
+<dt>Cena</dt><dd>West Loop: Time Out Market en Fulton Market, muchos puestos para elegir.</dd><dd class="c">≈ $60</dd>
+</dl></div></article>
+
+<article class="day" id="dia-4"><div><div class="dn">4</div><div class="dd">sáb 18 sep</div></div><div>
+<h3>Lincoln Park, el lago y los Cubs</h3>
+<dl class="it">
+<dt>9:30</dt><dd>Lincoln Park Zoo y Lincoln Park Conservatory.</dd><dd class="c">Gratis</dd>
+<dt>11:30</dt><dd>North Avenue Beach: el skyline visto desde el lago.</dd><dd class="c">Gratis</dd>
+<dt>13:00</dt><dd>Pizza de costra caramelizada en Pequod's (Lincoln Park).</dd><dd class="c">≈ $40</dd>
+<dt>Tarde</dt><dd>Partido de los Cubs en Wrigley Field (línea roja a Addison). Revisen el horario al comprar; si no hay juego, hagan el tour del estadio.</dd><dd class="c">≈ $50 c/u</dd>
+</dl></div></article>
+
+<article class="day" id="dia-5"><div><div class="dn">5</div><div class="dd">dom 19 sep</div></div><div>
+<h3>Pilsen, Magnificent Mile y comedia</h3>
+<dl class="it">
+<dt>10:00</dt><dd>Pilsen: National Museum of Mexican Art y los murales de la calle 18 (línea rosa a 18th).</dd><dd class="c">Gratis</dd>
+<dt>13:00</dt><dd>Carnitas Uruapan en Pilsen, o Italian beef en Al's #1 de Little Italy, el original de 1938.</dd><dd class="c">≈ $30</dd>
+<dt>15:30</dt><dd>Magnificent Mile y la Water Tower; palomitas Garrett "Chicago Mix" para el camino.</dd><dd class="c">≈ $15</dd>
+<dt>Noche</dt><dd>Show en The Second City (Old Town), el teatro de comedia de improvisación más famoso de la ciudad; o blues en Buddy Guy's Legends.</dd><dd class="c">≈ $40–60 c/u</dd>
+</dl></div></article>
+
+<article class="day" id="dia-6"><div><div class="dn">6</div><div class="dd">lun 20 sep</div></div><div>
+<h3>Último paseo y regreso</h3>
+<dl class="it">
+<dt>Mañana</dt><dd>Navy Pier o el Chicago French Market para los últimos recuerdos.</dd><dd class="c">Gratis</dd>
+<dt>11:00</dt><dd>Check-out; dejen las maletas en la recepción.</dd><dd class="c"></dd>
+<dt>Tarde</dt><dd>Línea naranja a Midway (lleguen 2 horas antes) y vuelo a El Paso.</dd><dd class="c">≈ $3 c/u</dd>
+</dl></div></article>
+<p class="note">El vuelo directo sale una vez al día: ajusten el día 1 y el día 6 al horario que salga a la venta.</p>
+</div></section>
+
+<section class="band" id="presupuesto" style="background:var(--bsoft)"><div class="wrap">
+<h2>Unos $3,300 para los dos; el hotel es el 40%</h2>
+<p class="lead">Estimado realista en dólares, con impuestos y propinas. Con buenas ofertas puede bajar a unos $2,600; con caprichos, subir a $4,000.</p>
+<div class="bars">
+<span class="l">Hotel, 5 noches con impuestos</span><span class="t"><i class="h" style="width:100%"></i></span><span class="v">$1,300</span><span class="p">39%</span>
+<span class="l">Comida y bebidas, 6 días</span><span class="t"><i style="width:50.8%"></i></span><span class="v">$660</span><span class="p">20%</span>
+<span class="l">Vuelos redondos ×2</span><span class="t"><i style="width:46.2%"></i></span><span class="v">$600</span><span class="p">18%</span>
+<span class="l">CityPASS ×2 ($144 c/u)</span><span class="t"><i style="width:22.2%"></i></span><span class="v">$288</span><span class="p">9%</span>
+<span class="l">Extras: Cubs, jazz, recuerdos</span><span class="t"><i style="width:20.8%"></i></span><span class="v">$270</span><span class="p">8%</span>
+<span class="l">Metro y 2 Ubers</span><span class="t"><i style="width:6.9%"></i></span><span class="v">$90</span><span class="p">3%</span>
+<span class="l">Una maleta documentada (ida y vuelta)</span><span class="t"><i style="width:6.9%"></i></span><span class="v">$90</span><span class="p">3%</span>
+</div>
+<div class="tot"><span>Total para 2: $3,298</span><span>Por persona: ≈ $1,650</span></div>
+<div class="grid2" style="margin-top:28px">
+<div><h3>Para gastar menos</h3><ul class="tight">
+<li>Vuelen martes o miércoles y solo con maleta de mano: ahorran $90.</li>
+<li>Hotel con desayuno incluido y comidas en food halls.</li>
+<li>Pase de metro de 1 día ($6) solo los días de muchos trayectos.</li>
+<li>El CityPASS conviene si visitan al menos 4 de sus 5 lugares; si no, compren sueltos.</li>
+</ul></div>
+<div><h3>Si quieren darse un gusto</h3><ul class="tight">
+<li>Crucero del Chicago Architecture Center ($57 c/u) aunque tengan el de CityPASS.</li>
+<li>Una cena especial en el West Loop (Girl &amp; the Goat o Au Cheval): ≈ $120–180 los dos.</li>
+<li>Cuarto con vista al río o al lago: ≈ $60–100 más por noche.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="comida"><div class="wrap">
+<h2>Lo que hay que comer en Chicago</h2>
+<div class="food" style="margin-top:16px">
+<div><b>Pizza deep dish</b>Lou Malnati's (clásica, mantequillosa), Pequod's (costra caramelizada) o Giordano's (la "stuffed", rellena).</div>
+<div><b>Italian beef</b>Al's #1 en Little Italy o Portillo's. Pídanla "dipped" (mojada en su jugo) y "hot" (con giardiniera picante).</div>
+<div><b>Hot dog estilo Chicago</b>Con pepinillo, tomate, cebolla, chiles sport y sal de apio. Nunca con cátsup.</div>
+<div><b>Garrett Popcorn</b>El "Chicago Mix": caramelo y queso cheddar revueltos. Mejor de lo que suena.</div>
+<div><b>Pilsen mexicano</b>Carnitas, tacos y pan dulce en la calle 18: sabor conocido a precio de barrio.</div>
+</div>
+</div></section>
+
+<section class="band" id="logistica" style="background:var(--bsoft)"><div class="wrap">
+<h2>Logística: metro, clima y papeles</h2>
+<div class="grid2" style="margin-top:16px">
+<div><h3>Moverse</h3><p>El metro "L" y los autobuses de la CTA se pagan con la app Ventra o tocando con tarjeta sin contacto. Viaje sencillo ≈ $3; pase de 1 día $6 (el de 3 días desapareció en 2026). De Midway al centro: línea naranja, 20–25 min; un Uber cuesta $25–40.</p></div>
+<div><h3>Clima y ropa</h3><p>A mediados de septiembre: 22–26 °C de día y 13–16 °C de noche, con lluvia unos 3 de cada 10 días. Lleven capas, una chamarra ligera, paraguas plegable y tenis cómodos: caminarán mucho.</p></div>
+<div><h3>Documentos</h3><p>Es un vuelo nacional: necesitan REAL ID o pasaporte. Si alguno viaja con visa láser (tarjeta de cruce fronterizo), necesita además el permiso I-94 para ir más allá de la zona fronteriza.</p></div>
+<div><h3>Propinas e impuestos</h3><p>Propina de 18–20% en restaurantes y bares. El impuesto en restaurantes del centro ronda 11–12% y el del hotel ≈ 19%. Ya van incluidos en el presupuesto.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="reservas"><div class="wrap">
+<h2>Qué reservar y cuándo</h2>
+<p class="lead">Márquenlo conforme avancen; la lista se guarda en este navegador.</p>
+<ul class="chk">
+<li><label><input type="checkbox" id="r1"><span class="w">Ya, dic 2026</span><span>Alertas de precio en Google Flights y Kayak: El Paso → Chicago, 15–20 sep 2027. Southwest también se revisa directo en southwest.com.</span></label></li>
+<li><label><input type="checkbox" id="r2"><span class="w">Ene–mar 2027</span><span>Reservar hotel con cancelación gratis; revisar el precio cada mes y re-reservar si baja.</span></label></li>
+<li><label><input type="checkbox" id="r3"><span class="w">Al abrir septiembre</span><span>Comprar los vuelos en cuanto Southwest publique el horario de septiembre (idealmente 2 a 4 meses antes).</span></label></li>
+<li><label><input type="checkbox" id="r4"><span class="w">Jul 2027</span><span>Boletos de los Cubs cuando confirmen horarios, y el CityPASS en citypass.com.</span></label></li>
+<li><label><input type="checkbox" id="r5"><span class="w">Ago 2027</span><span>Crucero del Architecture Center y show de The Second City, si los eligen.</span></label></li>
+<li><label><input type="checkbox" id="r6"><span class="w">1 semana antes</span><span>Reservar horarios de Shedd y Skydeck en el CityPASS, instalar Ventra y revisar el pronóstico.</span></label></li>
+</ul>
+</div></section>
+
+<section class="band" id="fuentes" style="padding-top:0"><div class="wrap">
+<h2>Fuentes</h2>
+<p class="note" style="margin-bottom:14px">Precios consultados en diciembre de 2026; los de 2027 casi no se publican todavía, así que son estimados.</p>
+<ol class="src">
+<li><a href="https://www.southwest.com/en/flights/flights-from-el-paso-to-chicago-midway">Southwest: El Paso a Chicago Midway</a></li>
+<li><a href="https://www.kayak.com/flight-routes/El-Paso-ELP/Chicago-O-Hare-Intl-ORD">Kayak: El Paso a O'Hare</a></li>
+<li><a href="https://www.expedia.com/lp/flights/elp/mdw/el-paso-to-chicago">Expedia: El Paso a Midway</a></li>
+<li><a href="https://www.momondo.com/flights/el-paso/chicago">Momondo: El Paso a Chicago</a></li>
+<li><a href="https://fortune.com/2026/04/08/southwest-hiking-baggage-fees-again-fuel-costs-iran-war-delta-jetblue-united-bags-fly-free-policy/">Fortune: nuevas tarifas de equipaje de Southwest</a></li>
+<li><a href="https://www.kayak.com/Chicago-Hotels-Hampton-Inn-Chicago-Downtown-N-Loop-Michigan-Ave-IL.2298561.ksp">Kayak: Hampton Inn Downtown/N Loop</a></li>
+<li><a href="https://www.kayak.com/Chicago-Hotels-citizenM-Chicago-Downtown.8973960.ksp">Kayak: citizenM Chicago Downtown</a></li>
+<li><a href="https://www.frommers.com/destinations/chicago/the-best-mid-range-hotels">Frommer's: hoteles de gama media en Chicago</a></li>
+<li><a href="https://www.choosechicago.com/press-media/in-the-news/chicago-city-council-boosts-downtown-hotel-taxes-to-19/">Choose Chicago: impuesto hotelero del centro al 19%</a></li>
+<li><a href="https://www.costar.com/article/642715229/chicago-emerges-as-a-top-u-s-hotel-market-in-2026">CoStar: mercado hotelero de Chicago 2026</a></li>
+<li><a href="https://www.citypass.com/chicago">Chicago CityPASS</a></li>
+<li><a href="https://www.architecture.org/rivercruise">Chicago Architecture Center: crucero por el río</a></li>
+<li><a href="https://theskydeck.com/tickets-shop/general-pricing/">Skydeck Chicago: precios</a></li>
+<li><a href="https://www.artic.edu/visit">Art Institute of Chicago: visita</a></li>
+<li><a href="https://www.sheddaquarium.org/plan-a-visit/get-tickets">Shedd Aquarium: boletos</a></li>
+<li><a href="https://www.cbsnews.com/chicago/news/cta-announces-fare-pass-hike-2026">CBS Chicago: tarifas de la CTA 2026</a></li>
+<li><a href="https://www.transitchicago.com/airports/">CTA: cómo llegar desde los aeropuertos</a></li>
+<li><a href="https://www.weather.gov/lot/September_Normals_Chicago">NWS: clima normal de septiembre en Chicago</a></li>
+<li><a href="https://www.weather.gov/lot/October_Normals_Chicago">NWS: clima normal de octubre en Chicago</a></li>
+<li><a href="https://days.to/when-is/chicago-marathon/2027">Fecha del Maratón de Chicago 2027</a></li>
+<li><a href="https://www.choosechicago.com/events-and-shows/arts-and-entertainment/open-house-chicago/">Choose Chicago: Open House Chicago</a></li>
+<li><a href="https://www.bleachernation.com/cubs/2026/07/16/the-chicago-cubs-2027-regular-season-schedule-is-out/">Bleacher Nation: calendario 2027 de los Cubs</a></li>
+<li><a href="https://chicago.suntimes.com/arts-and-culture/2026/09/13/mexican-independence-day-parade-operation-midway-blitz-year-later">Sun-Times: Desfile de la Independencia mexicana 2026</a></li>
+<li><a href="https://theinfatuation.com/chicago/guides/best-italian-beef-chicago">The Infatuation: el mejor Italian beef</a></li>
+</ol>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:20px"><div class="wrap">Plan para 2 adultos saliendo de El Paso, Texas. Todos los precios en dólares estadounidenses.</div></footer>
+
+<script>
+{
+const back=document.getElementById('back');
+const front=document.getElementById('front');
+let s=11;
+const r=()=>(s=s*16807%2147483647)/2147483647;
+let x=-10,h='';
+while(x<1210){const w=18+r()*26;const mid=x>140&&x<1000;const ht=mid?60+r()*115:28+r()*70;h+='<rect x="'+x.toFixed(1)+'" y="'+(260-ht).toFixed(1)+'" width="'+(w-2).toFixed(1)+'" height="'+ht.toFixed(1)+'"/>';x+=w;}
+back.innerHTML=h;
+x=-10;h='';
+while(x<1210){const w=26+r()*40;const ht=12+r()*40;h+='<rect x="'+x.toFixed(1)+'" y="'+(260-ht).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+ht.toFixed(1)+'"/>';x+=w+r()*8;}
+front.innerHTML=h;
+for(const tb of document.querySelectorAll('table.stack')){const hs=[...tb.querySelectorAll('thead th')].map(th=>th.textContent);for(const tr of tb.querySelectorAll('tbody tr'))[...tr.cells].forEach((td,i)=>{td.dataset.l=hs[i]||'';});}
+const KEY='chicago2027-reservas';
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
+for(const box of document.querySelectorAll('.chk input')){
+box.checked=!!saved[box.id];
+box.closest('li').classList.toggle('done',box.checked);
+box.addEventListener('change',()=>{saved[box.id]=box.checked;box.closest('li').classList.toggle('done',box.checked);try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
+}
+}
+</script>
+</body>
+</html>
