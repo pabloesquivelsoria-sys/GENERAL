@@ -238,10 +238,10 @@ add(
   P("El análisis de elementos finitos es un método numérico para resolver de forma aproximada problemas de ingeniería que serían muy difíciles de resolver a mano, como calcular los esfuerzos y deformaciones de una pieza con forma complicada. La idea es dividir la pieza en muchos pedazos pequeños y sencillos llamados elementos, que se unen entre sí en puntos llamados nodos."),
   P([t("Para cada elemento se plantean ecuaciones simples que relacionan fuerzas y desplazamientos. Luego la computadora junta todas esas ecuaciones en un sistema grande, "),
     t("[K]{u} = {F}", { bold: true }),
-    t(", donde K es la matriz de rigidez, u son los desplazamientos de los nodos y F las fuerzas aplicadas, y lo resuelve. Con los desplazamientos se calculan las deformaciones unitarias y, con las propiedades del material, los esfuerzos [1], [2]. Entre más pequeños sean los elementos, más se parece el resultado al comportamiento real, aunque el cálculo tarda más.")]),
+    t(", donde K es la matriz de rigidez, u son los desplazamientos de los nodos y F las fuerzas aplicadas, y lo resuelve. Con los desplazamientos se calculan las deformaciones unitarias y, con las propiedades del material, los esfuerzos. Entre más pequeños sean los elementos, más se parece el resultado al comportamiento real, aunque el cálculo tarda más.")]),
 
   H2("1.2 ¿Para qué se utiliza en la industria?"),
-  P("Se usa para probar un diseño en la computadora antes de fabricarlo. Así se encuentran las zonas débiles, se reduce el número de prototipos físicos y se ahorra tiempo y dinero [1], [4]. Algunos ejemplos son:"),
+  P("Se usa para probar un diseño en la computadora antes de fabricarlo. Así se encuentran las zonas débiles, se reduce el número de prototipos físicos y se ahorra tiempo y dinero. Algunos ejemplos son:"),
   bullet([t("Automotriz: ", { bold: true }), t("chasis, suspensiones, soportes de motor y pruebas virtuales de choque.")]),
   bullet([t("Aeroespacial: ", { bold: true }), t("alas, fuselajes y soportes que deben resistir mucho con el menor peso posible.")]),
   bullet([t("Manufactura y maquinaria: ", { bold: true }), t("flechas, engranes, bastidores, moldes y herramentales.")]),
@@ -249,31 +249,31 @@ add(
   bullet([t("Productos de consumo y médicos: ", { bold: true }), t("carcasas de plástico, empaques e implantes.")]),
 
   H2("1.3 ¿Qué es el esfuerzo de Von Mises?"),
-  P("Dentro de una pieza cargada actúan esfuerzos en varias direcciones al mismo tiempo (tensión, compresión y cortante), así que no basta con un solo número para compararlos con la resistencia del material. El esfuerzo de Von Mises, también llamado esfuerzo equivalente, junta todos esos esfuerzos en un solo valor positivo. Se basa en la teoría de la energía de distorsión: un material dúctil, como el acero, empieza a fluir (a deformarse de forma permanente) cuando el esfuerzo de Von Mises llega a su límite elástico [3]. En función de los esfuerzos principales σ₁, σ₂ y σ₃ se calcula así:"),
+  P("Dentro de una pieza cargada actúan esfuerzos en varias direcciones al mismo tiempo (tensión, compresión y cortante), así que no basta con un solo número para compararlos con la resistencia del material. El esfuerzo de Von Mises, también llamado esfuerzo equivalente, junta todos esos esfuerzos en un solo valor positivo. Se basa en la teoría de la energía de distorsión: un material dúctil, como el acero, empieza a fluir (a deformarse de forma permanente) cuando el esfuerzo de Von Mises llega a su límite elástico. En función de los esfuerzos principales σ₁, σ₂ y σ₃ se calcula así:"),
   ecuacion([t("σ", { size: 24 }), sub("VM"), t("  =  √ { [ (σ", { size: 24 }), sub("1"), t(" − σ", { size: 24 }), sub("2"),
     t(")", { size: 24 }), sup("2"), t(" + (σ", { size: 24 }), sub("2"), t(" − σ", { size: 24 }), sub("3"), t(")", { size: 24 }), sup("2"),
     t(" + (σ", { size: 24 }), sub("3"), t(" − σ", { size: 24 }), sub("1"), t(")", { size: 24 }), sup("2"), t(" ] / 2 }", { size: 24 })]),
   P("Por eso SOLIDWORKS muestra el mapa de colores de Von Mises junto con el límite elástico del material: si el valor máximo queda por debajo de ese límite, la pieza no falla por fluencia."),
 
   H2("1.4 ¿Qué es el desplazamiento de una pieza?"),
-  P("Es la distancia que se mueve cada punto de la pieza respecto a su posición original cuando se le aplica la carga. Se mide en unidades de longitud (mm) y tiene componentes en X, Y y Z. SOLIDWORKS muestra por defecto el desplazamiento resultante (URES), que es la magnitud total del movimiento [4]:"),
+  P("Es la distancia que se mueve cada punto de la pieza respecto a su posición original cuando se le aplica la carga. Se mide en unidades de longitud (mm) y tiene componentes en X, Y y Z. SOLIDWORKS muestra por defecto el desplazamiento resultante (URES), que es la magnitud total del movimiento:"),
   ecuacion([t("URES  =  √ ( UX", { size: 24 }), sup("2"), t(" + UY", { size: 24 }), sup("2"), t(" + UZ", { size: 24 }), sup("2"), t(" )", { size: 24 })]),
   P("El desplazamiento sirve para revisar la rigidez: una pieza puede resistir sin romperse y aun así deformarse demasiado para cumplir su función. En los resultados la deformación se dibuja exagerada con una escala de deformación para que se note, pero los valores de la barra de colores son los reales."),
 
   H2("1.5 ¿Qué es el factor de seguridad?"),
-  P("Es la relación entre lo que la pieza puede soportar y lo que realmente soporta. En un análisis estático se calcula dividiendo la resistencia del material, normalmente el límite elástico Sy, entre el esfuerzo máximo de Von Mises [3]:"),
+  P("Es la relación entre lo que la pieza puede soportar y lo que realmente soporta. En un análisis estático se calcula dividiendo la resistencia del material, normalmente el límite elástico Sy, entre el esfuerzo máximo de Von Mises:"),
   ecuacion([t("FS  =  S", { size: 24 }), sub("y"), t("  /  σ", { size: 24 }), sub("VM, máx")]),
-  P("Si el FS es mayor que 1, la pieza no llega a fluir; si es menor que 1, falla. En la práctica se buscan valores mayores que 1 para cubrir la incertidumbre en las cargas, en las propiedades del material y en la fabricación. El valor mínimo aceptable depende de la aplicación y de la norma o el cliente [3]."),
+  P("Si el FS es mayor que 1, la pieza no llega a fluir; si es menor que 1, falla. En la práctica se buscan valores mayores que 1 para cubrir la incertidumbre en las cargas, en las propiedades del material y en la fabricación. El valor mínimo aceptable depende de la aplicación y de la norma o el cliente."),
 
   H2("1.6 ¿Qué es el mallado?"),
-  P("Es el paso en el que el modelo se divide en elementos finitos. En piezas sólidas, SOLIDWORKS usa elementos tetraédricos (pirámides de cuatro caras). Con la malla de alta calidad cada tetraedro tiene 10 nodos, 4 en las esquinas y 6 a la mitad de las aristas, lo que le permite representar mejor la flexión [4], [5]."),
+  P("Es el paso en el que el modelo se divide en elementos finitos. En piezas sólidas, SOLIDWORKS usa elementos tetraédricos (pirámides de cuatro caras). Con la malla de alta calidad cada tetraedro tiene 10 nodos, 4 en las esquinas y 6 a la mitad de las aristas, lo que le permite representar mejor la flexión."),
   P("El tamaño de los elementos afecta el resultado: una malla fina es más exacta pero tarda más en resolverse, y una malla gruesa es rápida pero menos precisa. Por eso conviene refinar la malla donde los esfuerzos cambian mucho, como cerca de sujeciones, agujeros y esquinas."),
 
   H2("1.7 ¿Qué son las condiciones de frontera?"),
   P("Son las condiciones que indican cómo está sujeta la pieza y qué cargas recibe. Sin ellas el problema no tiene solución, porque la pieza quedaría «flotando» en el espacio. Se dividen en dos grupos:"),
   bullet([t("Restricciones o sujeciones: ", { bold: true }), t("limitan el movimiento de caras, aristas o puntos. Por ejemplo, la geometría fija impide cualquier desplazamiento, como si la pieza estuviera soldada o empotrada.")]),
   bullet([t("Cargas: ", { bold: true }), t("fuerzas, presiones, momentos, gravedad o cambios de temperatura que actúan sobre la pieza.")]),
-  P("Deben parecerse lo más posible a la situación real, porque un error en las sujeciones o en las cargas da resultados incorrectos aunque la malla sea muy buena [1], [4].", { spacing: { before: 100, after: 140, line: 288 } }),
+  P("Deben parecerse lo más posible a la situación real, porque un error en las sujeciones o en las cargas da resultados incorrectos aunque la malla sea muy buena.", { spacing: { before: 100, after: 140, line: 288 } }),
 );
 
 // ---------- Parte 2 ----------
@@ -372,18 +372,6 @@ add(
   P("Con 6 mm de espesor, la placa soporta los 100 N con un esfuerzo máximo de 52.59 MPa, un desplazamiento de 0.289 mm y un factor de seguridad de 4.2, así que es segura. Con 8 mm, el esfuerzo baja a 29.38 MPa, el desplazamiento a 0.122 mm y el factor de seguridad sube a 7.5."),
   P("El espesor influye mucho en la flexión: un aumento de 33 % en material redujo la deflexión a menos de la mitad. Aun así, la mejor opción depende de la aplicación. Si se busca ligereza y bajo costo, 6 mm es suficiente; si se necesita más rigidez o un margen de seguridad mayor, conviene la placa de 8 mm."),
 
-  H1("Fuentes de información"),
-  ...[
-    "[1]  D. L. Logan, A First Course in the Finite Element Method, 6.ª ed. Cengage Learning, 2017.",
-    "[2]  O. C. Zienkiewicz, R. L. Taylor y J. Z. Zhu, The Finite Element Method: Its Basis and Fundamentals, 7.ª ed. Butterworth-Heinemann, 2013.",
-    "[3]  R. G. Budynas y J. K. Nisbett, Shigley's Mechanical Engineering Design, 11.ª ed. McGraw-Hill Education, 2020.",
-    "[4]  P. M. Kurowski, Engineering Analysis with SOLIDWORKS Simulation 2020. SDC Publications, 2020.",
-    "[5]  Dassault Systèmes, Ayuda de SOLIDWORKS Simulation: mallado, sujeciones, trazados de tensión y verificación del factor de seguridad. [En línea]. Disponible: https://help.solidworks.com",
-  ].map((s) => new Paragraph({
-    children: [t(s, { size: 20 })],
-    spacing: { after: 100, line: 264 },
-    indent: { left: 440, hanging: 440 },
-  })),
 );
 
 // ---------- documento ----------
