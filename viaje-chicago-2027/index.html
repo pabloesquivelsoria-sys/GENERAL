@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chicago para dos</title>
-<meta name="claude:search" content="Plan de viaje de seis días a Chicago para dos personas saliendo de El Paso en septiembre de 2027: fechas recomendadas, vuelos directos, hoteles de gama media, departamentos de Airbnb, paquetes de vuelo y hotel, itinerario día a día, presupuesto estimado y lista de reservas. Diseño inspirado en la bandera de Chicago, con franjas azul celeste, estrellas rojas de seis puntas y un skyline ilustrado. Es una guía o itinerario de viaje.">
+<meta name="claude:search" content="Plan de viaje de seis días a Chicago para dos personas saliendo de El Paso en septiembre de 2027: fechas recomendadas, vuelos directos, hoteles de gama media, departamentos de Airbnb, paquetes de vuelo y hotel, una cotización de la versión más económica, itinerario día a día, presupuesto estimado y lista de reservas. Diseño inspirado en la bandera de Chicago, con franjas azul celeste, estrellas rojas de seis puntas y un skyline ilustrado. Es una guía o itinerario de viaje.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
@@ -72,6 +72,7 @@ th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom
 td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
 td.n,th.n{text-align:right;white-space:nowrap;padding-right:0;padding-left:16px}
 .nw{white-space:nowrap}
+td.n+td:not(.n),th.n+th:not(.n){padding-left:20px}
 .note{font-size:14px;color:var(--mut);margin-top:10px}
 .day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
 .day:first-of-type{border-top:2px solid var(--ink)}
@@ -110,6 +111,7 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 .it{grid-template-columns:max-content minmax(0,1fr)}.it .c{grid-column:2;text-align:left;margin-top:-4px;margin-bottom:6px}
 .chk label{grid-template-columns:28px minmax(0,1fr)}.chk label span:last-child{grid-column:2}
 .bars{grid-template-columns:minmax(0,1fr) max-content}.bars .t{grid-column:1/-1;order:3}.bars .p{display:none}}
+@media(max-width:600px){td.n+td:not(.n),td.n,th.n{padding-left:4px}.stack td.w{display:block;text-align:left}.stack td.w::before{display:block;max-width:none;margin-bottom:2px}}
 @media(prefers-reduced-motion:reduce){.st{transition:none}}
 </style>
 </head>
@@ -122,7 +124,7 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <div class="wrap top">
 <div>
 <h1>Chicago para dos, otoño 2027</h1>
-<p>Recomendación: <b>del miércoles 15 al lunes 20 de septiembre de 2027</b>, vuelo directo de El Paso a Midway, hotel céntrico con desayuno y CityPASS para lo imprescindible. Gama media: ni mochilero ni lujo.</p>
+<p>Recomendación: <b>del miércoles 15 al lunes 20 de septiembre de 2027</b>, vuelo directo de El Paso a Midway, hotel céntrico con desayuno y CityPASS para lo imprescindible. Gama media: ni mochilero ni lujo. <a href="#economico">La versión más barata sale en ≈ $1,680 para los dos.</a></p>
 </div>
 <div class="kpis">
 <div class="kpi"><b>≈ $3,300</b><span>total estimado para 2 (USD)</span></div>
@@ -174,10 +176,51 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 </nav>
 
 <nav class="nav" aria-label="Secciones"><div class="scroll">
-<a href="#fechas">Fechas</a><a href="#vuelos">Vuelos</a><a href="#hotel">Hotel</a><a href="#airbnb">Airbnb</a><a href="#paquetes">Paquetes</a><a href="#itinerario">Itinerario</a><a href="#presupuesto">Presupuesto</a><a href="#comida">Qué comer</a><a href="#logistica">Logística</a><a href="#reservas">Reservas</a><a href="#fuentes">Fuentes</a>
+<a href="#economico">Más barato</a><a href="#fechas">Fechas</a><a href="#vuelos">Vuelos</a><a href="#hotel">Hotel</a><a href="#airbnb">Airbnb</a><a href="#paquetes">Paquetes</a><a href="#itinerario">Itinerario</a><a href="#presupuesto">Presupuesto</a><a href="#comida">Qué comer</a><a href="#logistica">Logística</a><a href="#reservas">Reservas</a><a href="#fuentes">Fuentes</a>
 </div></nav>
 
 <main>
+<section class="band" id="economico"><div class="wrap">
+<h2>Lo más barato posible: ≈ $1,680 para los dos</h2>
+<p class="lead">Mismas fechas (15 al 20 de septiembre de 2027) y mismo itinerario, pero con vuelo básico sin maleta, un estudio de Airbnb bien calificado fuera del centro, pase de metro y atracciones gratis. Sale en ≈ <b>$840 por persona</b>, la mitad que el plan medio.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Concepto</th><th class="n">Plan medio</th><th class="n">Más económico</th><th>Cómo se logra</th></tr></thead>
+<tbody>
+<tr><td>Vuelos redondos ×2</td><td class="n">$600</td><td class="n"><b>$420</b></td><td class="w">Southwest tarifa Basic, que incluye maleta de mano y artículo personal. Las tarifas redondas más bajas vistas en la ruta: $188–$217 por persona. Compren con alerta de precio y salgan martes o miércoles.</td></tr>
+<tr><td>Maleta documentada</td><td class="n">$90</td><td class="n"><b>$0</b></td><td class="w">Solo maleta de mano y una mochila cada quien.</td></tr>
+<tr><td>Alojamiento, 5 noches con impuestos</td><td class="n">$1,300</td><td class="n"><b>$640</b></td><td class="w"><a href="https://www.airbnb.com/rooms/37273935">Estudio completo en Logan Square</a> a 3 minutos del metro (línea azul, ≈ 20 min al centro): $510 en Airbnb + ≈ 25% de impuestos. Calificación 4.82 (187 reseñas), cocina, wifi y entrada autónoma.</td></tr>
+<tr><td>Transporte</td><td class="n">$90</td><td class="n"><b>$50</b></td><td class="w">Pase de 7 días de la CTA, $25 por persona: cubre los trayectos del aeropuerto y todo el metro y autobús. Sin Uber.</td></tr>
+<tr><td>Comida, 6 días</td><td class="n">$660</td><td class="n"><b>$360</b></td><td class="w">≈ $60 al día para los dos: desayunos y algunas cenas en el estudio con compras del súper, comida callejera típica y una deep dish compartida.</td></tr>
+<tr><td>Atracciones</td><td class="n">$288</td><td class="n"><b>$148</b></td><td class="w">En vez del CityPASS, solo dos de pago: Art Institute ($32 c/u) y Skydeck (desde $32 c/u), más un viaje por el río en el Chicago Water Taxi ($10 c/u). Lo demás, gratis.</td></tr>
+<tr><td>Extras</td><td class="n">$270</td><td class="n"><b>$60</b></td><td class="w">Sin partido de los Cubs ni shows; un fondo para imprevistos y recuerdos.</td></tr>
+<tr><td><b>Total para 2</b></td><td class="n">$3,298</td><td class="n"><b style="color:var(--red)">$1,678</b></td><td class="w">Por persona: ≈ $840. Ahorro: ≈ $1,620.</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Precio del estudio visto en Airbnb el 10 de diciembre de 2026 para esas fechas; los impuestos de rentas cortas en Chicago suman ≈ 22–27%. El vuelo es un estimado: las tarifas de septiembre de 2027 todavía no salen a la venta.</p>
+<div class="grid3" style="margin-top:24px">
+<div class="card"><span class="tag">Aún más barato</span><h3>≈ $1,390 para los dos</h3><p style="margin:6px 0 0">Cambien el estudio por un <a href="https://www.airbnb.com/rooms/906735457944413780">cuarto privado con baño compartido</a> (Superhost, 4.87 con 97 reseñas) en el suroeste, a unos 15 minutos a pie de la línea naranja y cerca de Midway: $279 por 5 noches + impuestos ≈ $350. Ojo: compartirían el baño.</p></div>
+<div class="card pick"><span class="tag g">Un poco más, en el centro</span><h3>Muevan el viaje al 22–27 sep</h3><p style="margin:6px 0 0">Para esas fechas, el <a href="https://www.airbnb.com/rooms/19123858">Great Location Studio II</a> en River North (Superhost, 4.82 con 653 reseñas) cuesta $638: solo ≈ $160 más con impuestos, pero en pleno centro. Los Cubs ya no juegan en casa esa semana.</p></div>
+<div class="card"><h3>Cómo llegar al estudio</h3><p style="margin:6px 0 0">Desde Midway: línea naranja a Clark/Lake y transbordo a la azul hasta California (≈ 55 min). Si consiguen vuelo barato a O'Hare, la línea azul los deja directo en ≈ 35 min. El pase de 7 días cubre ambos.</p></div>
+</div>
+<div class="grid2" style="margin-top:24px">
+<div><h3>Gratis en esta versión</h3><ul class="tight">
+<li>Millennium Park, Chicago Cultural Center y el Riverwalk.</li>
+<li>Lincoln Park Zoo, el invernadero y North Avenue Beach.</li>
+<li>National Museum of Mexican Art y los murales de Pilsen.</li>
+<li>The 606, el parque elevado a unos 10 minutos a pie del estudio.</li>
+<li>Navy Pier y la vista del skyline desde el Adler Planetarium.</li>
+</ul></div>
+<div><h3>Para que salga a este precio</h3><ul class="tight">
+<li>Comparen Southwest Basic contra Frontier o Allegiant sumando lo que cobran por la maleta de mano.</li>
+<li>Tarifa Basic de Southwest: sin cargo por cambio (solo la diferencia de tarifa), asiento asignado al documentar y crédito válido 6 meses.</li>
+<li>Reserven el estudio con cancelación flexible y vuelvan a revisar su precio cada mes.</li>
+<li>Coman fuerte a mediodía en lugares baratos y desayunen en el estudio.</li>
+</ul></div>
+</div>
+</div></section>
+
 <section class="band" id="fechas"><div class="wrap">
 <h2>Septiembre gana: buen clima y precios de fin de temporada</h2>
 <p class="lead">Elegí mitad de septiembre porque todavía hace calor agradable, los Cubs juegan en casa y no coincide con el Maratón, que dispara los hoteles en octubre.</p>
@@ -419,6 +462,10 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <li><a href="https://www.timeout.com/chicago/news/airbnb-users-in-chicago-may-soon-have-to-pay-an-additional-4-tax-052126">Time Out: impuestos de Airbnb en Chicago</a></li>
 <li><a href="https://www.nerdwallet.com/article/travel/what-you-need-to-know-about-southwest-vacation-packages">NerdWallet: paquetes de Southwest Vacations</a></li>
 <li><a href="https://www.priceline.com/package-deals/en-us/US/MDW/package-deals-to-chicago-midway-airport.ssp">Priceline: paquetes a Chicago Midway</a></li>
+<li><a href="https://www.cbsnews.com/chicago/news/cta-announces-fare-pass-hike-2026">CBS Chicago: pase de 1 día $6 y fin del pase de 3 días</a></li>
+<li><a href="https://www.southwest.com/fares">Southwest: tipos de tarifa</a></li>
+<li><a href="https://chicagowatertaxi.com/blogs/news/chicago-water-taxi-fares-passes">Chicago Water Taxi: tarifas</a></li>
+<li><a href="https://www.airbnb.com/rooms/37273935">Airbnb: estudio en Logan Square</a></li>
 <li><a href="https://theinfatuation.com/chicago/guides/best-italian-beef-chicago">The Infatuation: el mejor Italian beef</a></li>
 </ol>
 </div></section>
