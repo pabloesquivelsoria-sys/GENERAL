@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chicago para dos</title>
-<meta name="claude:search" content="Plan de viaje de seis días a Chicago para dos personas saliendo de El Paso en septiembre de 2027: fechas recomendadas, vuelos directos, hoteles de gama media, departamentos de Airbnb, paquetes de vuelo y hotel, una cotización de la versión más económica, itinerario día a día, presupuesto estimado y lista de reservas. Diseño inspirado en la bandera de Chicago, con franjas azul celeste, estrellas rojas de seis puntas y un skyline ilustrado. Es una guía o itinerario de viaje.">
+<meta name="claude:search" content="Cotización y plan de viaje de seis días a Chicago para dos personas saliendo de El Paso en septiembre de 2027, en versión básica: vuelo directo en tarifa básica solo con maleta de mano, estudio de Airbnb, pase de metro, itinerario día a día con actividades gratis, guía de equipaje, alternativas de hotel y paquetes, y mejoras opcionales. Diseño inspirado en la bandera de Chicago, con franjas azul celeste, estrellas rojas de seis puntas y un skyline ilustrado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
@@ -84,6 +84,7 @@ td.n+td:not(.n),th.n+th:not(.n){padding-left:20px}
 .it dd{margin:0}
 .it .c{font-size:14px;color:var(--mut);text-align:right;white-space:nowrap}
 .bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content max-content;gap:10px 14px;align-items:center}
+.br{display:contents}
 .bars .l{font-weight:600}
 .bars .t{height:22px;background:var(--bsoft);border-radius:4px;overflow:hidden}
 .bars .t i{display:block;height:100%;background:var(--blue)}
@@ -91,7 +92,7 @@ td.n+td:not(.n),th.n+th:not(.n){padding-left:20px}
 .bars .v{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bars .p{text-align:right;color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
 .tot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:2px solid var(--ink);margin-top:14px;padding-top:10px;font-weight:700;font-size:18px}
-.tot span{white-space:nowrap}
+.tot span{white-space:normal}
 .food{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
 .food div{border-top:3px solid var(--red);padding-top:10px}
 .food b{display:block;font-size:17px}
@@ -110,7 +111,7 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 .route ol{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.route ol::before{display:none}
 .it{grid-template-columns:max-content minmax(0,1fr)}.it .c{grid-column:2;text-align:left;margin-top:-4px;margin-bottom:6px}
 .chk label{grid-template-columns:28px minmax(0,1fr)}.chk label span:last-child{grid-column:2}
-.bars{grid-template-columns:minmax(0,1fr) max-content}.bars .t{grid-column:1/-1;order:3}.bars .p{display:none}}
+.bars{display:block}.br{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:4px 12px;align-items:center;margin-bottom:12px}.br .l{grid-area:1/1}.br .v{grid-area:1/2}.bars .t{grid-column:1/-1;grid-row:2}.bars .p{display:none}}
 @media(max-width:600px){td.n+td:not(.n),td.n,th.n{padding-left:4px}.stack td.w{display:block;text-align:left}.stack td.w::before{display:block;max-width:none;margin-bottom:2px}}
 @media(prefers-reduced-motion:reduce){.st{transition:none}}
 </style>
@@ -124,13 +125,13 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <div class="wrap top">
 <div>
 <h1>Chicago para dos, otoño 2027</h1>
-<p>Recomendación: <b>del miércoles 15 al lunes 20 de septiembre de 2027</b>, vuelo directo de El Paso a Midway, hotel céntrico con desayuno y CityPASS para lo imprescindible. Gama media: ni mochilero ni lujo. <a href="#economico">La versión más barata sale en ≈ $1,680 para los dos.</a></p>
+<p>Plan básico, <b>del miércoles 15 al lunes 20 de septiembre de 2027</b>: vuelo directo de El Paso a Midway en tarifa Basic solo con maleta de mano, estudio de Airbnb en Logan Square, pase de metro y casi todo gratis. <a href="#economico">Cotización completa</a>, con impuestos y propinas.</p>
 </div>
 <div class="kpis">
-<div class="kpi"><b>≈ $3,300</b><span>total estimado para 2 (USD)</span></div>
-<div class="kpi"><b>≈ $1,650</b><span>por persona, todo incluido</span></div>
+<div class="kpi"><b>$1,678</b><span>total para 2, todo incluido (USD)</span></div>
+<div class="kpi"><b>$839</b><span>por persona</span></div>
 <div class="kpi"><b>5 noches</b><span>6 días en la ciudad</span></div>
-<div class="kpi"><b>≈ 3 h</b><span>vuelo directo ELP → MDW</span></div>
+<div class="kpi"><b>$0</b><span>en equipaje: solo maleta de mano</span></div>
 </div>
 </div>
 </header>
@@ -167,34 +168,34 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <nav class="route" aria-label="Días del viaje">
 <ol>
 <li><a href="#dia-1"><svg class="st"><use href="#star"/></svg><b>Día 1, mié 15</b><small>Llegada y el río</small></a></li>
-<li><a href="#dia-2"><svg class="st"><use href="#star"/></svg><b>Día 2, jue 16</b><small>Arte y arquitectura</small></a></li>
-<li><a href="#dia-3"><svg class="st"><use href="#star"/></svg><b>Día 3, vie 17</b><small>Museos y Skydeck</small></a></li>
-<li><a href="#dia-4"><svg class="st"><use href="#star"/></svg><b>Día 4, sáb 18</b><small>Lincoln Park y Cubs</small></a></li>
+<li><a href="#dia-2"><svg class="st"><use href="#star"/></svg><b>Día 2, jue 16</b><small>Arte y el río</small></a></li>
+<li><a href="#dia-3"><svg class="st"><use href="#star"/></svg><b>Día 3, vie 17</b><small>Invernadero y Skydeck</small></a></li>
+<li><a href="#dia-4"><svg class="st"><use href="#star"/></svg><b>Día 4, sáb 18</b><small>Lincoln Park y Wrigley</small></a></li>
 <li><a href="#dia-5"><svg class="st"><use href="#star"/></svg><b>Día 5, dom 19</b><small>Pilsen y Mag Mile</small></a></li>
 <li><a href="#dia-6"><svg class="st"><use href="#star"/></svg><b>Día 6, lun 20</b><small>Regreso</small></a></li>
 </ol>
 </nav>
 
 <nav class="nav" aria-label="Secciones"><div class="scroll">
-<a href="#economico">Más barato</a><a href="#fechas">Fechas</a><a href="#vuelos">Vuelos</a><a href="#hotel">Hotel</a><a href="#airbnb">Airbnb</a><a href="#paquetes">Paquetes</a><a href="#itinerario">Itinerario</a><a href="#presupuesto">Presupuesto</a><a href="#comida">Qué comer</a><a href="#logistica">Logística</a><a href="#reservas">Reservas</a><a href="#fuentes">Fuentes</a>
+<a href="#economico">Cotización</a><a href="#equipaje">Equipaje</a><a href="#itinerario">Itinerario</a><a href="#fechas">Fechas</a><a href="#vuelos">Vuelos</a><a href="#airbnb">Airbnb</a><a href="#hotel">Hotel</a><a href="#paquetes">Paquetes</a><a href="#mejoras">Mejoras</a><a href="#comida">Qué comer</a><a href="#logistica">Logística</a><a href="#reservas">Reservas</a><a href="#fuentes">Fuentes</a>
 </div></nav>
 
 <main>
 <section class="band" id="economico"><div class="wrap">
-<h2>Lo más barato posible: ≈ $1,680 para los dos</h2>
-<p class="lead">Mismas fechas (15 al 20 de septiembre de 2027) y mismo itinerario, pero con vuelo básico sin maleta, un estudio de Airbnb bien calificado fuera del centro, pase de metro y atracciones gratis. Sale en ≈ <b>$840 por persona</b>, la mitad que el plan medio.</p>
+<h2>Cotización del plan básico: $1,678 para los dos, todo incluido</h2>
+<p class="lead">Del 15 al 20 de septiembre de 2027, 2 adultos: vuelo redondo en tarifa Basic con maleta de mano, 5 noches en un estudio de Airbnb, metro, comida, atracciones e imprevistos, con impuestos y propinas. Sale en <b>$839 por persona</b>.</p>
 <div class="scroll">
 <table class="stack">
-<thead><tr><th>Concepto</th><th class="n">Plan medio</th><th class="n">Más económico</th><th>Cómo se logra</th></tr></thead>
+<thead><tr><th>Concepto</th><th class="n">Para 2</th><th class="n">Por persona</th><th>Qué incluye</th></tr></thead>
 <tbody>
-<tr><td>Vuelos redondos ×2</td><td class="n">$600</td><td class="n"><b>$420</b></td><td class="w">Southwest tarifa Basic, que incluye maleta de mano y artículo personal. Las tarifas redondas más bajas vistas en la ruta: $188–$217 por persona. Compren con alerta de precio y salgan martes o miércoles.</td></tr>
-<tr><td>Maleta documentada</td><td class="n">$90</td><td class="n"><b>$0</b></td><td class="w">Solo maleta de mano y una mochila cada quien.</td></tr>
-<tr><td>Alojamiento, 5 noches con impuestos</td><td class="n">$1,300</td><td class="n"><b>$640</b></td><td class="w"><a href="https://www.airbnb.com/rooms/37273935">Estudio completo en Logan Square</a> a 3 minutos del metro (línea azul, ≈ 20 min al centro): $510 en Airbnb + ≈ 25% de impuestos. Calificación 4.82 (187 reseñas), cocina, wifi y entrada autónoma.</td></tr>
-<tr><td>Transporte</td><td class="n">$90</td><td class="n"><b>$50</b></td><td class="w">Pase de 7 días de la CTA, $25 por persona: cubre los trayectos del aeropuerto y todo el metro y autobús. Sin Uber.</td></tr>
-<tr><td>Comida, 6 días</td><td class="n">$660</td><td class="n"><b>$360</b></td><td class="w">≈ $60 al día para los dos: desayunos y algunas cenas en el estudio con compras del súper, comida callejera típica y una deep dish compartida.</td></tr>
-<tr><td>Atracciones</td><td class="n">$288</td><td class="n"><b>$148</b></td><td class="w">En vez del CityPASS, solo dos de pago: Art Institute ($32 c/u) y Skydeck (desde $32 c/u), más un viaje por el río en el Chicago Water Taxi ($10 c/u). Lo demás, gratis.</td></tr>
-<tr><td>Extras</td><td class="n">$270</td><td class="n"><b>$60</b></td><td class="w">Sin partido de los Cubs ni shows; un fondo para imprevistos y recuerdos.</td></tr>
-<tr><td><b>Total para 2</b></td><td class="n">$3,298</td><td class="n"><b style="color:var(--red)">$1,678</b></td><td class="w">Por persona: ≈ $840. Ahorro: ≈ $1,620.</td></tr>
+<tr><td>Vuelo redondo El Paso ⇄ Midway</td><td class="n"><b>$420</b></td><td class="n">$210</td><td class="w">Southwest directo, tarifa Basic: maleta de mano y artículo personal incluidos. Estimado con las tarifas redondas más bajas vistas en la ruta ($188–$217 por persona).</td></tr>
+<tr><td>Equipaje</td><td class="n"><b>$0</b></td><td class="n">$0</td><td class="w">Solo maleta de mano y mochila. Documentar costaría $45 por maleta en cada trayecto.</td></tr>
+<tr><td>Alojamiento, 5 noches con impuestos</td><td class="n"><b>$640</b></td><td class="n">$320</td><td class="w"><a href="https://www.airbnb.com/rooms/37273935">Estudio completo en Logan Square</a>: $510 en Airbnb + ≈ 25% de impuestos. Calificación 4.82 (187 reseñas), cocina, wifi y entrada autónoma, a 3 minutos de la línea azul (≈ 20 min al centro).</td></tr>
+<tr><td>Transporte</td><td class="n"><b>$50</b></td><td class="n">$25</td><td class="w">Pase de 7 días de la CTA: todo el metro y autobús, incluidos los trayectos al aeropuerto.</td></tr>
+<tr><td>Comida, 6 días</td><td class="n"><b>$360</b></td><td class="n">$180</td><td class="w">≈ $60 al día para los dos: desayunos en el estudio, comida callejera típica y una deep dish compartida.</td></tr>
+<tr><td>Atracciones</td><td class="n"><b>$148</b></td><td class="n">$74</td><td class="w">Art Institute ($32), Skydeck (desde $32) y el Chicago Water Taxi por el río ($10). Lo demás del itinerario es gratis.</td></tr>
+<tr><td>Imprevistos y recuerdos</td><td class="n"><b>$60</b></td><td class="n">$30</td><td class="w">Fondo de reserva.</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b style="color:var(--red)">$1,678</b></td><td class="n"><b>$839</b></td><td class="w">El plan medio (hotel con desayuno, CityPASS, Cubs y maleta documentada) salía en ≈ $3,300. Abajo está cuánto suma cada mejora.</td></tr>
 </tbody>
 </table>
 </div>
@@ -205,7 +206,7 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <div class="card"><h3>Cómo llegar al estudio</h3><p style="margin:6px 0 0">Desde Midway: línea naranja a Clark/Lake y transbordo a la azul hasta California (≈ 55 min). Si consiguen vuelo barato a O'Hare, la línea azul los deja directo en ≈ 35 min. El pase de 7 días cubre ambos.</p></div>
 </div>
 <div class="grid2" style="margin-top:24px">
-<div><h3>Gratis en esta versión</h3><ul class="tight">
+<div><h3>Gratis en el plan</h3><ul class="tight">
 <li>Millennium Park, Chicago Cultural Center y el Riverwalk.</li>
 <li>Lincoln Park Zoo, el invernadero y North Avenue Beach.</li>
 <li>National Museum of Mexican Art y los murales de Pilsen.</li>
@@ -221,7 +222,110 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 </div>
 </div></section>
 
-<section class="band" id="fechas"><div class="wrap">
+<section class="band" id="equipaje" style="background:var(--bsoft)"><div class="wrap">
+<h2>Equipaje: todo cabe en la maleta de mano</h2>
+<p class="lead">La tarifa Basic de Southwest incluye, por persona, una maleta de mano y un artículo personal sin costo. Para 6 días en septiembre alcanza si empacan en capas.</p>
+<div class="grid2">
+<div>
+<h3>Lo que permite la tarifa Basic</h3>
+<ul class="tight">
+<li><b>Maleta de mano:</b> hasta 24 × 16 × 10 pulgadas (61 × 41 × 25 cm), contando ruedas y asas.</li>
+<li><b>Artículo personal:</b> mochila o bolsa que quepa bajo el asiento de enfrente (≈ 41 × 34 × 20 cm).</li>
+<li><b>Líquidos:</b> envases de hasta 100 ml, todos en una bolsa transparente de 1 litro por persona.</li>
+<li><b>Asiento:</b> se asigna al hacer check-in, que abre 24 horas antes del vuelo.</li>
+<li>Si al final necesitan documentar: $45 la primera maleta en cada trayecto.</li>
+</ul>
+<h3 style="margin-top:18px">Si cambian de aerolínea</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Tarifa más barata</th><th>¿Maleta de mano gratis?</th></tr></thead>
+<tbody>
+<tr><td>Southwest Basic</td><td>Sí, más artículo personal</td></tr>
+<tr><td>American Basic Economy</td><td>Sí, más artículo personal</td></tr>
+<tr><td>United Basic Economy</td><td>No: solo artículo personal en vuelos nacionales</td></tr>
+<tr><td>Frontier y Allegiant</td><td>No: se paga aparte</td></tr>
+</tbody></table></div>
+<p class="note">Reglas vigentes en 2026; confírmenlas al comprar.</p>
+</div>
+<div>
+<h3>Qué llevar cada quien</h3>
+<ul class="tight">
+<li>4 camisetas o blusas y 2 pantalones (uno puesto).</li>
+<li>Una sudadera o suéter y una chamarra ligera impermeable, puesta en el avión.</li>
+<li>Tenis cómodos puestos y un calzado ligero de repuesto.</li>
+<li>Ropa interior y calcetines para 6 días, o lavar a mano a la mitad del viaje.</li>
+<li>Paraguas plegable, cargador portátil y una botella vacía para rellenar.</li>
+<li>Artículos de baño en envases de viaje, o comprarlos en el súper allá.</li>
+<li>REAL ID o pasaporte, y el I-94 si alguno viaja con visa láser.</li>
+</ul>
+<p class="note">En el anuncio del estudio no aparece lavadora; si la necesitan, busquen una lavandería de autoservicio cerca.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="itinerario"><div class="wrap">
+<h2>Itinerario día por día</h2>
+<p class="lead">Pensado para el plan básico: casi todo gratis, dos entradas de pago y comida típica barata. La base es el estudio de Logan Square, a 20 minutos del centro en la línea azul.</p>
+
+<article class="day" id="dia-1"><div><div class="dn">1</div><div class="dd">mié 15 sep</div></div><div>
+<h3>Llegada y Logan Square</h3>
+<dl class="it">
+<dt>Tarde</dt><dd>Vuelo directo El Paso → Midway. Línea naranja a Clark/Lake y azul hasta California (≈ 55 min); entrada autónoma al estudio.</dd><dd class="c">Pase de 7 días</dd>
+<dt>Súper</dt><dd>Compras para desayunos y algunas cenas.</dd><dd class="c">≈ $40</dd>
+<dt>Atardecer</dt><dd>The 606, el parque elevado sobre una antigua vía de tren, y el bulevar de Logan Square.</dd><dd class="c">Gratis</dd>
+<dt>Cena</dt><dd>Tacos en Logan Square o sobre Milwaukee Avenue.</dd><dd class="c">≈ $25 los dos</dd>
+</dl></div></article>
+
+<article class="day" id="dia-2"><div><div class="dn">2</div><div class="dd">jue 16 sep</div></div><div>
+<h3>Arte, arquitectura y el río</h3>
+<dl class="it">
+<dt>9:00</dt><dd>Millennium Park: Cloud Gate ("The Bean"), Crown Fountain y Lurie Garden.</dd><dd class="c">Gratis</dd>
+<dt>10:00</dt><dd>Chicago Cultural Center, con la cúpula de vidrio Tiffany más grande del mundo.</dd><dd class="c">Gratis</dd>
+<dt>11:00</dt><dd>Art Institute of Chicago: Nighthawks, American Gothic y los impresionistas. Unas 3 horas.</dd><dd class="c">$32 c/u</dd>
+<dt>14:30</dt><dd>Hot dog estilo Chicago o Italian beef en Portillo's.</dd><dd class="c">≈ $25 los dos</dd>
+<dt>16:00</dt><dd>Chicago Riverwalk a pie, con los rascacielos encima.</dd><dd class="c">Gratis</dd>
+<dt>17:30</dt><dd>Chicago Water Taxi de Michigan Avenue a Chinatown: la vista de la arquitectura desde el río por una fracción del crucero.</dd><dd class="c">$10 c/u</dd>
+<dt>Cena</dt><dd>Chinatown: dumplings o fideos.</dd><dd class="c">≈ $30 los dos</dd>
+</dl></div></article>
+
+<article class="day" id="dia-3"><div><div class="dn">3</div><div class="dd">vie 17 sep</div></div><div>
+<h3>Invernadero, lago y Skydeck al atardecer</h3>
+<dl class="it">
+<dt>9:30</dt><dd>Garfield Park Conservatory, uno de los invernaderos más grandes del país (línea verde a Conservatory). Revisen en su sitio si piden reservación.</dd><dd class="c">Gratis</dd>
+<dt>13:00</dt><dd>Italian beef en Al's #1 de Little Italy, el original de 1938.</dd><dd class="c">≈ $25 los dos</dd>
+<dt>15:00</dt><dd>Museum Campus a pie por la orilla del lago hasta el Adler Planetarium y Northerly Island: la mejor foto del skyline.</dd><dd class="c">Gratis</dd>
+<dt>18:30</dt><dd>Skydeck en la Willis Tower: el balcón de cristal The Ledge, a 412 m, con la puesta de sol.</dd><dd class="c">desde $32 c/u</dd>
+<dt>Cena</dt><dd>En el estudio.</dd><dd class="c">≈ $15</dd>
+</dl></div></article>
+
+<article class="day" id="dia-4"><div><div class="dn">4</div><div class="dd">sáb 18 sep</div></div><div>
+<h3>Lincoln Park, el lago y Wrigley</h3>
+<dl class="it">
+<dt>9:30</dt><dd>Lincoln Park Zoo y Lincoln Park Conservatory.</dd><dd class="c">Gratis</dd>
+<dt>11:30</dt><dd>North Avenue Beach: el skyline visto desde el lago.</dd><dd class="c">Gratis</dd>
+<dt>13:00</dt><dd>Deep dish de costra caramelizada en Pequod's (Lincoln Park), una para los dos.</dd><dd class="c">≈ $40 los dos</dd>
+<dt>Tarde</dt><dd>Wrigley Field por fuera y el ambiente de Wrigleyville (línea roja a Addison). Los Cubs juegan en casa esa semana; un partido no está incluido en la cotización.</dd><dd class="c">Gratis</dd>
+</dl></div></article>
+
+<article class="day" id="dia-5"><div><div class="dn">5</div><div class="dd">dom 19 sep</div></div><div>
+<h3>Pilsen y Magnificent Mile</h3>
+<dl class="it">
+<dt>10:00</dt><dd>Pilsen: National Museum of Mexican Art y los murales de la calle 18 (línea rosa a 18th).</dd><dd class="c">Gratis</dd>
+<dt>13:00</dt><dd>Carnitas Uruapan en Pilsen.</dd><dd class="c">≈ $30 los dos</dd>
+<dt>15:30</dt><dd>Magnificent Mile y la Water Tower; palomitas Garrett "Chicago Mix" para el camino.</dd><dd class="c">≈ $15</dd>
+<dt>Noche</dt><dd>Paseo por Wicker Park, a dos estaciones del estudio.</dd><dd class="c">Gratis</dd>
+</dl></div></article>
+
+<article class="day" id="dia-6"><div><div class="dn">6</div><div class="dd">lun 20 sep</div></div><div>
+<h3>Último paseo y regreso</h3>
+<dl class="it">
+<dt>Mañana</dt><dd>Navy Pier o un último café en el barrio.</dd><dd class="c">Gratis</dd>
+<dt>11:00</dt><dd>Salida del estudio. Con solo maleta de mano pueden pasear con ella si el vuelo es tarde.</dd><dd class="c"></dd>
+<dt>Tarde</dt><dd>Línea azul y naranja a Midway (≈ 55 min; lleguen 2 horas antes) y vuelo a El Paso.</dd><dd class="c">Pase de 7 días</dd>
+</dl></div></article>
+<p class="note">El vuelo directo sale una vez al día: ajusten el día 1 y el día 6 al horario que salga a la venta.</p>
+</div></section>
+
+<section class="band" id="fechas" style="background:var(--bsoft)"><div class="wrap">
 <h2>Septiembre gana: buen clima y precios de fin de temporada</h2>
 <p class="lead">Elegí mitad de septiembre porque todavía hace calor agradable, los Cubs juegan en casa y no coincide con el Maratón, que dispara los hoteles en octubre.</p>
 <div class="grid3">
@@ -234,28 +338,55 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 </div>
 </div></section>
 
-<section class="band" id="vuelos" style="background:var(--bsoft)"><div class="wrap grid2">
+<section class="band" id="vuelos"><div class="wrap grid2">
 <div>
-<h2>Vuelo directo a Midway con Southwest</h2>
+<h2>Vuelo directo a Midway con Southwest, tarifa Basic</h2>
 <p>Southwest tiene un vuelo directo diario de El Paso a Midway (MDW), de unas 3 horas, y suele ser lo más barato. Midway está a 25 minutos del centro en la línea naranja del metro. United vuela directo a O'Hare (ORD) todos los días como respaldo.</p>
-<p>En sitios como Kayak, Expedia y Momondo se han visto viajes redondos entre <b class="nw">$188</b> y <b class="nw">$341</b> por persona; presupuesto <b class="nw">$300</b> por persona para septiembre.</p>
-<p class="note">Maleta documentada en Southwest: $45 la primera (desde abril de 2026). Viajen con maleta de mano o compartan una documentada.</p>
+<p>En Kayak, Expedia y Momondo se han visto viajes redondos entre <b class="nw">$188</b> y <b class="nw">$341</b> por persona. Para la tarifa Basic, la cotización usa <b class="nw">$210</b> por persona.</p>
+<p class="note">La tarifa Basic incluye maleta de mano y artículo personal; documentar cuesta $45 la primera maleta en cada trayecto.</p>
 </div>
 <div class="scroll">
 <table class="stack">
-<thead><tr><th>Opción</th><th>Llega a</th><th class="n">Duración</th><th class="n">Redondo por persona</th></tr></thead>
+<thead><tr><th>Opción</th><th>Llega a</th><th class="n">Duración</th><th class="n">Redondo por persona, tarifa más barata</th></tr></thead>
 <tbody>
-<tr><td>Southwest directo, 1 al día</td><td>Midway (MDW)</td><td class="n">≈ 3 h</td><td class="n">$200–$350</td></tr>
-<tr><td>United directo, diario</td><td>O'Hare (ORD)</td><td class="n">≈ 3–3.5 h</td><td class="n">$220–$350</td></tr>
+<tr><td>Southwest directo Basic, 1 al día</td><td>Midway (MDW)</td><td class="n">≈ 3 h</td><td class="n">$190–$260</td></tr>
+<tr><td>United directo, diario (Basic Economy sin maleta de mano)</td><td>O'Hare (ORD)</td><td class="n">≈ 3–3.5 h</td><td class="n">$220–$350</td></tr>
 </tbody>
 </table>
-<p class="note">Desde O'Hare: línea azul del metro al centro (≈ 45 min, tarifa especial de unos $5–6).</p>
+<p class="note">Desde O'Hare, la línea azul llega directo a Logan Square en ≈ 35 min; el pase de 7 días la cubre.</p>
 </div>
 </div></section>
 
+<section class="band" id="airbnb" style="background:var(--bsoft)"><div class="wrap">
+<h2>Airbnb: el estudio del plan y opciones más céntricas</h2>
+<p class="lead">El estudio de Logan Square es el más barato bien calificado que encontré para el 15–20 de septiembre de 2027. Si quieren dormir más cerca del centro, estas son las alternativas. Los precios incluyen las tarifas de Airbnb pero no los impuestos, que en Chicago suman ≈ 22–27%.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Alojamiento</th><th>Zona</th><th>Tipo</th><th class="n">Calificación</th><th class="n">5 noches</th><th class="n">Noche</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.airbnb.com/rooms/37273935">Lovely Studio, 3min walk to train</a> (plan básico)</td><td>Logan Square, junto a la línea azul</td><td>Estudio, cocina, entrada autónoma</td><td class="n">4.82 (187)</td><td class="n">$510</td><td class="n">$102</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/17438902">Great Location!!-12</a></td><td>River North, a 2 cuadras del metro</td><td>1 recámara, cama queen</td><td class="n">4.81 (685)</td><td class="n">$782</td><td class="n">$156</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/49504197">Great Location Studio</a></td><td>River North</td><td>Estudio, cama queen; Superhost</td><td class="n">4.78 (341)</td><td class="n">$762</td><td class="n">$152</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/733280380926817650">Wicker Park Historic, Art-Filled, Urban Oasis #2</a></td><td>West Town / Wicker Park</td><td>2 recámaras, 3 camas</td><td class="n">4.81 (265)</td><td class="n">$785</td><td class="n">$157</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/45784632">Spacious Studio w/Balcony in Bucktown/Wicker Park</a></td><td>Bucktown / Wicker Park</td><td>Estudio con balcón, 2 camas</td><td class="n">4.95 (197)</td><td class="n">$888</td><td class="n">$178</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/1319677006434058293">Garden Apartment in Historic Pilsen Arts Area</a></td><td>Pilsen</td><td>1 recámara, 2 camas</td><td class="n">4.91 (86)</td><td class="n">$1,037</td><td class="n">$207</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/14144295">Explore the City from an Elegant, Urban Retreat</a></td><td>West Town, cerca del West Loop</td><td>Condo de 1 recámara; Superhost</td><td class="n">4.85 (465)</td><td class="n">$1,161</td><td class="n">$232</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/50194260">Lincoln Paradise – Steps to Park &amp; Zoo!</a></td><td>Lincoln Park</td><td>1 recámara, cama queen</td><td class="n">4.91 (319)</td><td class="n">$1,305</td><td class="n">$261</td></tr>
+<tr><td><a href="https://www.airbnb.com/rooms/507517">Private Lincoln Square Garden Apt</a></td><td>Lincoln Square (≈ 35 min al centro)</td><td>1 recámara, cama queen</td><td class="n">4.93 (514)</td><td class="n">$648</td><td class="n">$130</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Precios vistos en Airbnb el 9 y 10 de diciembre de 2026 para esas fechas; pueden cambiar. Algunos anfitriones ya aplican descuento por reservar con anticipación.</p>
+<div class="grid2" style="margin-top:24px">
+<div class="card"><h3>Hotel Hampton Inn (Loop)</h3><p style="margin:6px 0 0">≈ <b>$1,300</b> por 5 noches con impuestos. Desayuno caliente incluido, recepción 24 horas y limpieza diaria.</p></div>
+<div class="card pick"><h3>Airbnb "Great Location!!-12" (River North)</h3><p style="margin:6px 0 0">$782 + ≈ 25% de impuestos = ≈ <b>$980</b>. Sin desayuno (≈ $150 más en 5 días), pero con cocina y más espacio. Ahorro neto: ≈ $150–$300.</p></div>
+</div>
+<p class="note">Para quedarse en el centro sin pagar hotel, el Airbnb de River North cuesta ≈ $340 más que el estudio de Logan Square. Lean las reglas de check-in y cancelación antes de pagar.</p>
+</div></section>
+
 <section class="band" id="hotel"><div class="wrap">
-<h2>Hotel en el Loop, con desayuno incluido</h2>
-<p class="lead">Dormir en el centro ahorra transporte: casi todo el itinerario queda a pie o a una estación. Mi favorito es el Hampton Inn del edificio Art Déco porque el desayuno caliente gratis ahorra unos $30 al día para dos.</p>
+<h2>Si prefieren hotel: el Loop con desayuno incluido</h2>
+<p class="lead">Cuesta ≈ $660 más que el estudio del plan básico, pero quedan a pie de casi todo y con desayuno, recepción 24 horas y limpieza diaria. Mi favorito es el Hampton Inn del edificio Art Déco, porque el desayuno caliente gratis ahorra unos $30 al día para dos.</p>
 <div class="scroll">
 <table class="stack">
 <thead><tr><th>Hotel</th><th>Zona</th><th>Lo bueno</th><th>Ojo</th><th class="n">Noche aprox.</th></tr></thead>
@@ -269,35 +400,9 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <p class="note">Rangos estimados para septiembre de 2027 a partir de tarifas vistas en Kayak y Priceline en 2026 (≈ $100–$150 en temporada baja) y del promedio de Chicago en octubre de 2026 (≈ $235). Súmenle el impuesto hotelero del centro, ≈ 19%. Reserven con cancelación gratis y revisen el precio cada mes.</p>
 </div></section>
 
-<section class="band" id="airbnb" style="background:var(--bsoft)"><div class="wrap">
-<h2>Airbnb: un departamento en River North sale más barato que el hotel</h2>
-<p class="lead">Busqué en Airbnb las fechas exactas (15 al 20 de septiembre de 2027, 2 adultos, alojamiento completo) y ya hay precios. Los bien calificados y bien conectados cuestan $130–$260 por noche con tarifas incluidas, pero <b>sin impuestos</b> (los precios de la tabla tampoco los incluyen), que en Chicago suman alrededor de 23–27%.</p>
-<div class="scroll">
-<table class="stack">
-<thead><tr><th>Alojamiento</th><th>Zona</th><th>Tipo</th><th class="n">Calificación</th><th class="n">5 noches</th><th class="n">Noche</th></tr></thead>
-<tbody>
-<tr><td><a href="https://www.airbnb.com/rooms/17438902">Great Location!!-12</a></td><td>River North, a 2 cuadras del metro</td><td>1 recámara, cama queen</td><td class="n">4.81 (685)</td><td class="n">$782</td><td class="n">$156</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/49504197">Great Location Studio</a></td><td>River North</td><td>Estudio, cama queen; Superhost</td><td class="n">4.78 (341)</td><td class="n">$762</td><td class="n">$152</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/733280380926817650">Wicker Park Historic, Art-Filled, Urban Oasis #2</a></td><td>West Town / Wicker Park</td><td>2 recámaras, 3 camas</td><td class="n">4.81 (265)</td><td class="n">$785</td><td class="n">$157</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/45784632">Spacious Studio w/Balcony in Bucktown/Wicker Park</a></td><td>Bucktown / Wicker Park</td><td>Estudio con balcón, 2 camas</td><td class="n">4.95 (197)</td><td class="n">$888</td><td class="n">$178</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/1319677006434058293">Garden Apartment in Historic Pilsen Arts Area</a></td><td>Pilsen</td><td>1 recámara, 2 camas</td><td class="n">4.91 (86)</td><td class="n">$1,037</td><td class="n">$207</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/14144295">Explore the City from an Elegant, Urban Retreat</a></td><td>West Town, cerca del West Loop</td><td>Condo de 1 recámara; Superhost</td><td class="n">4.85 (465)</td><td class="n">$1,161</td><td class="n">$232</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/50194260">Lincoln Paradise – Steps to Park &amp; Zoo!</a></td><td>Lincoln Park</td><td>1 recámara, cama queen</td><td class="n">4.91 (319)</td><td class="n">$1,305</td><td class="n">$261</td></tr>
-<tr><td><a href="https://www.airbnb.com/rooms/507517">Private Lincoln Square Garden Apt</a></td><td>Lincoln Square (≈ 35 min al centro)</td><td>1 recámara, cama queen</td><td class="n">4.93 (514)</td><td class="n">$648</td><td class="n">$130</td></tr>
-</tbody>
-</table>
-</div>
-<p class="note">Precios vistos en Airbnb el 9 de diciembre de 2026 para esas fechas; pueden cambiar. Algunos anfitriones ya aplican descuento por reservar con anticipación.</p>
-<div class="grid2" style="margin-top:24px">
-<div class="card"><h3>Hotel Hampton Inn (Loop)</h3><p style="margin:6px 0 0">≈ <b>$1,300</b> por 5 noches con impuestos. Desayuno caliente incluido, recepción 24 horas y limpieza diaria.</p></div>
-<div class="card pick"><h3>Airbnb "Great Location!!-12" (River North)</h3><p style="margin:6px 0 0">$782 + ≈ 25% de impuestos = ≈ <b>$980</b>. Sin desayuno (≈ $150 más en 5 días), pero con cocina y más espacio. Ahorro neto: ≈ $150–$300.</p></div>
-</div>
-<p class="note">Mi recomendación: si quieren comodidad y desayuno resuelto, el hotel; si prefieren ahorrar un poco y tener cocina, el Airbnb de River North (opción 1 o 2), que queda igual de cerca del itinerario. Lean las reglas de check-in y cancelación antes de pagar.</p>
-</div></section>
-
-<section class="band" id="paquetes"><div class="wrap">
-<h2>Paquetes de vuelo y hotel: conviene solo si bajan de $1,900</h2>
-<p class="lead">Por separado, los vuelos ($600) y 5 noches de hotel con impuestos ($1,300) suman ≈ $1,900 para los dos. Un paquete vale la pena si cuesta menos con un hotel igual de céntrico (Loop o River North).</p>
+<section class="band" id="paquetes" style="background:var(--bsoft)"><div class="wrap">
+<h2>Paquetes de vuelo y hotel: no le ganan al plan básico</h2>
+<p class="lead">En el plan básico, vuelo y estudio suman ≈ $1,060 para los dos, y un paquete con hotel céntrico difícilmente baja de eso. Sirven si prefieren hotel: ahí conviene si cuesta menos de ≈ $1,900, lo que suman por separado los vuelos en tarifa normal ($600) y 5 noches de hotel con impuestos ($1,300).</p>
 <div class="grid3">
 <div class="card pick"><span class="tag">Primero aquí</span><h3>Southwest Vacations</h3><p style="margin:6px 0 0">Es la que incluye el vuelo directo El Paso → Midway. No cobra cancelación de la parte aérea del paquete.</p></div>
 <div class="card"><h3>Expedia</h3><p style="margin:6px 0 0">Arma vuelo y hotel juntos y dice que el paquete suele salir más barato. Filtren por zona y revisen las tarifas extra del hotel.</p></div>
@@ -306,97 +411,23 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 <p class="note">No pude leer las ofertas en vivo: Expedia rechazó la consulta automática y no tuve permiso para leer Priceline, Kayak ni Southwest Vacations desde aquí. Los paquetes de septiembre de 2027 aparecerán cuando las aerolíneas publiquen esos vuelos; busquen con estas fechas entre febrero y abril de 2027.</p>
 </div></section>
 
-<section class="band" id="itinerario" style="padding-top:0"><div class="wrap">
-<h2>Itinerario día por día</h2>
-<p class="lead">Con un ritmo tranquilo: una zona por día, comidas típicas en el camino y las noches libres para jazz, comedia o béisbol.</p>
-
-<article class="day" id="dia-1"><div><div class="dn">1</div><div class="dd">mié 15 sep</div></div><div>
-<h3>Llegada y paseo por el río</h3>
-<dl class="it">
-<dt>Tarde</dt><dd>Vuelo directo El Paso → Midway. Línea naranja al Loop (20–25 min) y check-in.</dd><dd class="c">≈ $3 c/u</dd>
-<dt>Atardecer</dt><dd>Chicago Riverwalk y el puente de Michigan Avenue, con el Wrigley Building y la Tribune Tower enfrente.</dd><dd class="c">Gratis</dd>
-<dt>Cena</dt><dd>Primera pizza deep dish en Lou Malnati's (River North).</dd><dd class="c">≈ $45 los dos</dd>
-</dl></div></article>
-
-<article class="day" id="dia-2"><div><div class="dn">2</div><div class="dd">jue 16 sep</div></div><div>
-<h3>Arte y arquitectura</h3>
-<dl class="it">
-<dt>9:00</dt><dd>Millennium Park: Cloud Gate ("The Bean"), Crown Fountain y Lurie Garden.</dd><dd class="c">Gratis</dd>
-<dt>10:00</dt><dd>Chicago Cultural Center, con la cúpula de vidrio Tiffany más grande del mundo.</dd><dd class="c">Gratis</dd>
-<dt>11:00</dt><dd>Art Institute of Chicago: Nighthawks, American Gothic y los impresionistas. Unas 3 horas.</dd><dd class="c">CityPASS</dd>
-<dt>14:30</dt><dd>Comida en Revival Food Hall (Loop).</dd><dd class="c">≈ $35</dd>
-<dt>16:00</dt><dd>Crucero de arquitectura por el río: el de Shoreline entra en el CityPASS; el del Chicago Architecture Center es el mejor narrado.</dd><dd class="c">CityPASS o $57 c/u</dd>
-<dt>Noche</dt><dd>Jazz en vivo en Andy's Jazz Club (River North).</dd><dd class="c">≈ $20–30 c/u</dd>
-</dl></div></article>
-
-<article class="day" id="dia-3"><div><div class="dn">3</div><div class="dd">vie 17 sep</div></div><div>
-<h3>Museum Campus y el Skydeck al atardecer</h3>
-<dl class="it">
-<dt>9:00</dt><dd>Shedd Aquarium (reserven hora con el CityPASS; lleguen temprano).</dd><dd class="c">CityPASS</dd>
-<dt>12:30</dt><dd>Field Museum: SUE, el T. rex más completo que existe.</dd><dd class="c">CityPASS</dd>
-<dt>16:00</dt><dd>Caminata al Adler Planetarium y Northerly Island: la mejor foto del skyline.</dd><dd class="c">Gratis</dd>
-<dt>18:30</dt><dd>Skydeck en la Willis Tower: el balcón de cristal The Ledge, a 412 m, con la puesta de sol.</dd><dd class="c">CityPASS</dd>
-<dt>Cena</dt><dd>West Loop: Time Out Market en Fulton Market, muchos puestos para elegir.</dd><dd class="c">≈ $60</dd>
-</dl></div></article>
-
-<article class="day" id="dia-4"><div><div class="dn">4</div><div class="dd">sáb 18 sep</div></div><div>
-<h3>Lincoln Park, el lago y los Cubs</h3>
-<dl class="it">
-<dt>9:30</dt><dd>Lincoln Park Zoo y Lincoln Park Conservatory.</dd><dd class="c">Gratis</dd>
-<dt>11:30</dt><dd>North Avenue Beach: el skyline visto desde el lago.</dd><dd class="c">Gratis</dd>
-<dt>13:00</dt><dd>Pizza de costra caramelizada en Pequod's (Lincoln Park).</dd><dd class="c">≈ $40</dd>
-<dt>Tarde</dt><dd>Partido de los Cubs en Wrigley Field (línea roja a Addison). Revisen el horario al comprar; si no hay juego, hagan el tour del estadio.</dd><dd class="c">≈ $50 c/u</dd>
-</dl></div></article>
-
-<article class="day" id="dia-5"><div><div class="dn">5</div><div class="dd">dom 19 sep</div></div><div>
-<h3>Pilsen, Magnificent Mile y comedia</h3>
-<dl class="it">
-<dt>10:00</dt><dd>Pilsen: National Museum of Mexican Art y los murales de la calle 18 (línea rosa a 18th).</dd><dd class="c">Gratis</dd>
-<dt>13:00</dt><dd>Carnitas Uruapan en Pilsen, o Italian beef en Al's #1 de Little Italy, el original de 1938.</dd><dd class="c">≈ $30</dd>
-<dt>15:30</dt><dd>Magnificent Mile y la Water Tower; palomitas Garrett "Chicago Mix" para el camino.</dd><dd class="c">≈ $15</dd>
-<dt>Noche</dt><dd>Show en The Second City (Old Town), el teatro de comedia de improvisación más famoso de la ciudad; o blues en Buddy Guy's Legends.</dd><dd class="c">≈ $40–60 c/u</dd>
-</dl></div></article>
-
-<article class="day" id="dia-6"><div><div class="dn">6</div><div class="dd">lun 20 sep</div></div><div>
-<h3>Último paseo y regreso</h3>
-<dl class="it">
-<dt>Mañana</dt><dd>Navy Pier o el Chicago French Market para los últimos recuerdos.</dd><dd class="c">Gratis</dd>
-<dt>11:00</dt><dd>Check-out; dejen las maletas en la recepción.</dd><dd class="c"></dd>
-<dt>Tarde</dt><dd>Línea naranja a Midway (lleguen 2 horas antes) y vuelo a El Paso.</dd><dd class="c">≈ $3 c/u</dd>
-</dl></div></article>
-<p class="note">El vuelo directo sale una vez al día: ajusten el día 1 y el día 6 al horario que salga a la venta.</p>
-</div></section>
-
-<section class="band" id="presupuesto" style="background:var(--bsoft)"><div class="wrap">
-<h2>Unos $3,300 para los dos; el hotel es el 40%</h2>
-<p class="lead">Estimado realista en dólares, con impuestos y propinas. Con buenas ofertas puede bajar a unos $2,600; con caprichos, subir a $4,000.</p>
+<section class="band" id="mejoras"><div class="wrap">
+<h2>Si quieren subir de nivel: cuánto suma cada mejora</h2>
+<p class="lead">Partiendo de los $1,678 del plan básico, para los dos. El hotel es lo que más cambia el total; lo demás son gustos sueltos.</p>
 <div class="bars">
-<span class="l">Hotel, 5 noches con impuestos</span><span class="t"><i class="h" style="width:100%"></i></span><span class="v">$1,300</span><span class="p">39%</span>
-<span class="l">Comida y bebidas, 6 días</span><span class="t"><i style="width:50.8%"></i></span><span class="v">$660</span><span class="p">20%</span>
-<span class="l">Vuelos redondos ×2</span><span class="t"><i style="width:46.2%"></i></span><span class="v">$600</span><span class="p">18%</span>
-<span class="l">CityPASS ×2 ($144 c/u)</span><span class="t"><i style="width:22.2%"></i></span><span class="v">$288</span><span class="p">9%</span>
-<span class="l">Extras: Cubs, jazz, recuerdos</span><span class="t"><i style="width:20.8%"></i></span><span class="v">$270</span><span class="p">8%</span>
-<span class="l">Metro y 2 Ubers</span><span class="t"><i style="width:6.9%"></i></span><span class="v">$90</span><span class="p">3%</span>
-<span class="l">Una maleta documentada (ida y vuelta)</span><span class="t"><i style="width:6.9%"></i></span><span class="v">$90</span><span class="p">3%</span>
+<div class="br"><span class="l">Hotel Hampton Inn con desayuno, en vez del estudio</span><span class="t"><i class="h" style="width:100.0%"></i></span><span class="v">+$660</span><span class="p">$330 c/u</span></div>
+<div class="br"><span class="l">Comer en restaurante todas las comidas</span><span class="t"><i style="width:45.5%"></i></span><span class="v">+$300</span><span class="p">$150 c/u</span></div>
+<div class="br"><span class="l">CityPASS: Shedd, Field Museum y crucero incluidos</span><span class="t"><i style="width:21.2%"></i></span><span class="v">+$140</span><span class="p">$70 c/u</span></div>
+<div class="br"><span class="l">Crucero del Chicago Architecture Center</span><span class="t"><i style="width:17.3%"></i></span><span class="v">+$114</span><span class="p">$57 c/u</span></div>
+<div class="br"><span class="l">Partido de los Cubs</span><span class="t"><i style="width:15.2%"></i></span><span class="v">+$100</span><span class="p">$50 c/u</span></div>
+<div class="br"><span class="l">Una noche de jazz o comedia</span><span class="t"><i style="width:15.2%"></i></span><span class="v">+$100</span><span class="p">$50 c/u</span></div>
+<div class="br"><span class="l">Una maleta documentada compartida</span><span class="t"><i style="width:13.6%"></i></span><span class="v">+$90</span><span class="p">$45 c/u</span></div>
+<div class="br"><span class="l">Uber del aeropuerto, ida y vuelta</span><span class="t"><i style="width:9.1%"></i></span><span class="v">+$60</span><span class="p">$30 c/u</span></div>
 </div>
-<div class="tot"><span>Total para 2: $3,298</span><span>Por persona: ≈ $1,650</span></div>
-<div class="grid2" style="margin-top:28px">
-<div><h3>Para gastar menos</h3><ul class="tight">
-<li>Vuelen martes o miércoles y solo con maleta de mano: ahorran $90.</li>
-<li>Airbnb en River North en vez de hotel: ahorran ≈ $150–$300.</li>
-<li>Hotel con desayuno incluido y comidas en food halls.</li>
-<li>Pase de metro de 1 día ($6) solo los días de muchos trayectos.</li>
-<li>El CityPASS conviene si visitan al menos 4 de sus 5 lugares; si no, compren sueltos.</li>
-</ul></div>
-<div><h3>Si quieren darse un gusto</h3><ul class="tight">
-<li>Crucero del Chicago Architecture Center ($57 c/u) aunque tengan el de CityPASS.</li>
-<li>Una cena especial en el West Loop (Girl &amp; the Goat o Au Cheval): ≈ $120–180 los dos.</li>
-<li>Cuarto con vista al río o al lago: ≈ $60–100 más por noche.</li>
-</ul></div>
-</div>
+<div class="tot"><span>Con todas las mejoras: <span class="nw">≈ $3,242</span> para los dos</span><span>Prácticamente el plan medio</span></div>
 </div></section>
 
-<section class="band" id="comida"><div class="wrap">
+<section class="band" id="comida" style="background:var(--bsoft)"><div class="wrap">
 <h2>Lo que hay que comer en Chicago</h2>
 <div class="food" style="margin-top:16px">
 <div><b>Pizza deep dish</b>Lou Malnati's (clásica, mantequillosa), Pequod's (costra caramelizada) o Giordano's (la "stuffed", rellena).</div>
@@ -407,30 +438,30 @@ footer{background:var(--blue);color:#0b1620;font-size:14px}
 </div>
 </div></section>
 
-<section class="band" id="logistica" style="background:var(--bsoft)"><div class="wrap">
+<section class="band" id="logistica"><div class="wrap">
 <h2>Logística: metro, clima y papeles</h2>
 <div class="grid2" style="margin-top:16px">
-<div><h3>Moverse</h3><p>El metro "L" y los autobuses de la CTA se pagan con la app Ventra o tocando con tarjeta sin contacto. Viaje sencillo ≈ $3; pase de 1 día $6 (el de 3 días desapareció en 2026). De Midway al centro: línea naranja, 20–25 min; un Uber cuesta $25–40.</p></div>
+<div><h3>Moverse</h3><p>El metro "L" y los autobuses de la CTA se pagan con la app Ventra o tocando con tarjeta sin contacto. Para 6 días conviene el pase de 7 días ($25 c/u), que cubre todo, incluidos los aeropuertos; el viaje sencillo cuesta ≈ $3 y el pase de 1 día $6. De Midway al estudio: línea naranja y azul, ≈ 55 min; un Uber cuesta $25–40.</p></div>
 <div><h3>Clima y ropa</h3><p>A mediados de septiembre: 22–26 °C de día y 13–16 °C de noche, con lluvia unos 3 de cada 10 días. Lleven capas, una chamarra ligera, paraguas plegable y tenis cómodos: caminarán mucho.</p></div>
 <div><h3>Documentos</h3><p>Es un vuelo nacional: necesitan REAL ID o pasaporte. Si alguno viaja con visa láser (tarjeta de cruce fronterizo), necesita además el permiso I-94 para ir más allá de la zona fronteriza.</p></div>
-<div><h3>Propinas e impuestos</h3><p>Propina de 18–20% en restaurantes y bares. El impuesto en restaurantes del centro ronda 11–12% y el del hotel ≈ 19%. Ya van incluidos en el presupuesto.</p></div>
+<div><h3>Propinas e impuestos</h3><p>Propina de 18–20% en restaurantes y bares. El impuesto en restaurantes del centro ronda 11–12% y el de rentas como Airbnb ≈ 22–27%. Ya van incluidos en la cotización.</p></div>
 </div>
 </div></section>
 
-<section class="band" id="reservas"><div class="wrap">
+<section class="band" id="reservas" style="background:var(--bsoft)"><div class="wrap">
 <h2>Qué reservar y cuándo</h2>
 <p class="lead">Márquenlo conforme avancen; la lista se guarda en este navegador.</p>
 <ul class="chk">
 <li><label><input type="checkbox" id="r1"><span class="w">Ya, dic 2026</span><span>Alertas de precio en Google Flights y Kayak: El Paso → Chicago, 15–20 sep 2027. Southwest también se revisa directo en southwest.com.</span></label></li>
-<li><label><input type="checkbox" id="r2"><span class="w">Ene–mar 2027</span><span>Reservar hotel o Airbnb con cancelación gratis; revisar el precio cada mes y re-reservar si baja.</span></label></li>
-<li><label><input type="checkbox" id="r3"><span class="w">Al abrir septiembre</span><span>Comprar los vuelos en cuanto Southwest publique el horario de septiembre (idealmente 2 a 4 meses antes) y comparar contra paquetes de Southwest Vacations, Expedia y Priceline.</span></label></li>
-<li><label><input type="checkbox" id="r4"><span class="w">Jul 2027</span><span>Boletos de los Cubs cuando confirmen horarios, y el CityPASS en citypass.com.</span></label></li>
-<li><label><input type="checkbox" id="r5"><span class="w">Ago 2027</span><span>Crucero del Architecture Center y show de The Second City, si los eligen.</span></label></li>
-<li><label><input type="checkbox" id="r6"><span class="w">1 semana antes</span><span>Reservar horarios de Shedd y Skydeck en el CityPASS, instalar Ventra y revisar el pronóstico.</span></label></li>
+<li><label><input type="checkbox" id="r2"><span class="w">Ene–mar 2027</span><span>Reservar el estudio de Logan Square en Airbnb con cancelación flexible; revisar el precio cada mes.</span></label></li>
+<li><label><input type="checkbox" id="r3"><span class="w">Al abrir septiembre</span><span>Comprar los vuelos en tarifa Basic de Southwest en cuanto publique el horario de septiembre (idealmente 2 a 4 meses antes).</span></label></li>
+<li><label><input type="checkbox" id="r4"><span class="w">Ago 2027</span><span>Medir las maletas de mano (61 × 41 × 25 cm como máximo) y armar la lista de ropa.</span></label></li>
+<li><label><input type="checkbox" id="r5"><span class="w">Sep 2027</span><span>Comprar en línea las entradas del Art Institute y del Skydeck (al atardecer del viernes 17); revisar si el Garfield Park Conservatory pide reservación.</span></label></li>
+<li><label><input type="checkbox" id="r6"><span class="w">1 semana antes</span><span>Instalar Ventra y comprar el pase de 7 días; hacer check-in 24 horas antes del vuelo para el asiento; revisar el pronóstico.</span></label></li>
 </ul>
 </div></section>
 
-<section class="band" id="fuentes" style="padding-top:0"><div class="wrap">
+<section class="band" id="fuentes"><div class="wrap">
 <h2>Fuentes</h2>
 <p class="note" style="margin-bottom:14px">Precios consultados en diciembre de 2026; los de 2027 casi no se publican todavía, así que son estimados.</p>
 <ol class="src">
